@@ -69,6 +69,7 @@ If you only have a few minutes, start here:
 3. [Campaign Navigation](Navigation.md) - the full map of the wiki
 4. [Recaps](Recaps/README.md) - higher-level summaries of recent threads
 5. [NPC Index](NPCs/README.md) and [Faction Index](Factions/README.md) - useful when names come up mid-session
+6. [Matrix Player Handouts](Tech/Matrix/README.md#player-handouts) - if you play a decker or use a cyberterminal: MSPs, Matrix speeds, and writing your own programs
 
 ## Good New-Player Questions
 

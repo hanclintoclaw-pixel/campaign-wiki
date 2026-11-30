@@ -4,6 +4,13 @@ Reference index for notable Nashville-area Matrix hosts and Matrix table workflo
 
 Most entries include a descriptive host profile plus example **SR3-style host stats, IC mix, and routine task target numbers** for table use. Session-discovery records may instead document only what the crew actually reached, without inventing a full host stat block. Machine-readable host profiles for supported minigame tools are indexed at [data/matrix-hosts/index.json](../../data/matrix-hosts/index.json).
 
+## Player handouts
+
+Plain-language rules handouts for play at the Matrix, written for deckers and casual cyberterminal users. Rules citations are to SR3 printed pages; anything the table still has to decide is labeled on the page.
+
+- [Matrix Service Providers and Matrix Speeds](MSPs-and-Matrix-Speeds.md) — MSPs, commcodes, jackpoint four-number blocks, I/O speed and base bandwidth, and why the slowest link in the chain owns your run.
+- [Writing Utilities](Writing-Utilities.md) — what it takes to write your own programs: Computer (Programming), rating caps, program size and task period, plans, suites, rented mainframe time, bugs, and buying versus building.
+
 ## Host-building guide
 
 - [Matrix Host Construction Guide](Host-Construction-Guide.md) — public door / secure door pattern, subsystem verbs, confirmation nodes, and Decker Experience profile guidance.
