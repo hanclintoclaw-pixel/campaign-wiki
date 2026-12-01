@@ -10,6 +10,7 @@ Plain-language rules handouts for play at the Matrix, written for deckers and ca
 
 - [Matrix Service Providers and Matrix Speeds](MSPs-and-Matrix-Speeds.md) — MSPs, commcodes, jackpoint four-number blocks, I/O speed and base bandwidth, and why the slowest link in the chain owns your run.
 - [Writing Utilities](Writing-Utilities.md) — what it takes to write your own programs: Computer (Programming), rating caps, program size and task period, plans, suites, rented mainframe time, bugs, and buying versus building.
+- [Two-Tone's Starter Kit](Two-Tones-Starter-Kit.md) — a work-along story: Tommy Two-Tone writes a rack of low-rated utilities for a rookie decker, with the dice pools, target numbers, plans and choices behind every job spelled out in parentheses.
 
 ## Host-building guide
 
