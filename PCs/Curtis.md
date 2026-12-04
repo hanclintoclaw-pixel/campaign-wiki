@@ -3,11 +3,12 @@ title: Curtis
 type: player-character
 visibility: player-safe
 status: active
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 canon_status: current-sheet
 confidence: high
 tags: [pc, rigger, active-crew]
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2026-11-19.md
   - ../Sessions/2026-11-12.md
   - ../Sessions/2026-10-29.md
@@ -60,11 +61,11 @@ sources:
   - Discord request to add 12,000¥ and 8 Karma to Curtis, 2026-10-22
   - Discord request to correct Curtis's current Karma Pool to 9 and Good Karma (advancement Karma) to 25, 2026-10-29
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-21
+generated_at: 2026-12-04
 table_reference:
   schema_version: 1
   entity_kind: pc
-  as_of: '2026-11-22'
+  as_of: '2026-12-03'
   facts:
     identity:
       value: Curtis
@@ -79,11 +80,11 @@ table_reference:
       source_refs:
       - '#overview'
     current_status:
-      value: Active player character.
+      value: Active PC; temporary Nashville concert assignment with limited building-rigger access.
       assertion_status: provisional
       qualifiers: []
       source_refs:
-      - '#overview'
+      - '#december-3--current-update'
     specialties:
       value:
       - Gunnery 5
@@ -105,6 +106,7 @@ table_reference:
     equipment: Rigger Asset Highlights
     history: Karma And Nuyen Ledger
 
+
 ---
 
 # Curtis
@@ -115,10 +117,15 @@ table_reference:
 - **Karma:** 25 Good Karma for advancement.
 - **Nuyen:** 19,503.33 nuyen tracked; unpriced expenses and pending project costs are not deducted.
 - **Karma Pool:** 9 dice, last explicitly confirmed October 29.
-- **As of:** 2026-11-21 balance-summary review. Latest no-change ledger entry: 2026-11-19.
+- **As of:** 2026-12-03 closeout review; confirmed events applied once; no new advancement award or salary received. Earlier balance assumptions and initialization dates remain in the ledger.
 <!-- /current-pc-balances:v1 -->
 
 This is the current tracking summary, not a new award or a reconstruction of missing finances. Keep its qualifications with the values. Update this section and the dated history together for every confirmed award, expense or correction, during or between sessions; apply each event once. See [balance maintenance](README.md#balance-maintenance).
+
+## December 3 — Current Update
+
+Located underground cable access for Mevin’s successful corporate-host entry. His cover application became an offer letter with a temporary Nashville concert assignment; he began limited building-rigger work and spotted unidentified watchers across the street. No higher-level rigger takeover occurred. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 
 ## Overview
 
@@ -235,6 +242,8 @@ After the 2026-10-01 session, Curtis and the other established runners introduce
 - During [Session 2026-10-22](../Sessions/2026-10-22.md), Curtis joined from a hotel room in Troy, Michigan, with only a work laptop and an unresponsive TV, and played the whole session in theater-of-the-mind from the GM's descriptions. He rolled Willpower 5 against 6 and asked to spend **2 Karma from his Karma Pool** to throw off Lula Bell Sandusky's lingering truth-compulsion, with the GM adding 2 more, regaining his clear-headed judgment about the dwarf who had tried to have him killed. He then climbed into Grandpa's captain's chair, deployed [Belmont](../Vehicles/Belmont.md) down the rear ramp, and drove the Doberman **through the front wall of the McDonald's** past a Coke machine to bear on two guards, spending his actions for the turn on the deployment. After they fled, he cold-bloodedly cut both of them down with the mini-tank's machine guns because he had not loaded stun grenades — the GM marked it as killing them for the crime of not knowing their boss was a secret monster. He gave [Kyron](../PCs/Kyron.md) permission to store a possessed corpse in Grandpa's under-floor storage, later moved to the compound's deep freeze, and set up chains, padlocks, a chair, and a head bag for the captive. Kurgan handed him the guard's 250¥ toward cleanup and submachine-gun ammunition. He argued successfully for handing the transformation footage to the mayor, partly on the genuine grounds that Haggar deserved a warning, and rolled Electronics to anonymize Mevin's hostile Princeps call. **+12,000¥ and +8 Karma already recorded per the GM's 2026-10-22 request.**
 
 ## Karma And Nuyen Ledger
+
+- **2026-12-03:** No advancement Karma, nuyen award or actual salary receipt. Advancement and cash totals unchanged; prior qualifications remain. [Session 2026-12-03](../Sessions/2026-12-03.md).
 
 For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) above. Entries below are dated history; an old subtotal is not the current balance.
 
@@ -394,6 +403,8 @@ Curtis's Backpack Arms rig is accepted as garage-built wearable utility gear for
 
 ## Relevant Sessions
 
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — corporate-host entry, offer letters and first security duty; no award.
+
 - [2026-11-19](../Sessions/2026-11-19.md) — kept outside overwatch as Mevin and Kurgan completed the buyer meeting; no award or spend.
 - [2026-11-12](../Sessions/2026-11-12.md) — shaped satellite-office reconnaissance and buyer cover; no purchase, reward or office entry.
 
@@ -417,6 +428,8 @@ Curtis's Backpack Arms rig is accepted as garage-built wearable utility gear for
   **Body 4**, **Quickness 6**, **Strength 5**, **Charisma 1**, **Intelligence 5**, **Willpower 5**, **Essence 1.84**, **Reaction 5**, **Initiative 5+1D6**, **Magic -**.
 
 ## Sources
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — archived transcript and timestamp anchors on that page.
 
 - [Session 2026-11-19](../Sessions/2026-11-19.md) — archived transcript and timestamp anchors on the session page.
 - [Session 2026-11-12](../Sessions/2026-11-12.md) — archived transcript and timestamp anchors on the session page.

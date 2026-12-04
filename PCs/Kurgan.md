@@ -3,11 +3,12 @@ title: Kurgan
 type: player-character
 visibility: player-safe
 status: active
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 canon_status: canon
 confidence: medium
 tags: [pc, cyber-samurai, active-crew]
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2026-11-19.md
   - ../Sessions/2026-11-12.md
   - ../Sessions/2026-10-29.md
@@ -25,7 +26,8 @@ sources:
   - GM-confirmed identification in the Player Characters crew portrait, 2026-10-07
   - GM-confirmed appearance details, 2026-10-07
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-21
+generated_at: 2026-12-04
+
 ---
 
 # Kurgan
@@ -34,9 +36,9 @@ generated_at: 2026-11-21
 
 <!-- current-pc-balances:v1 -->
 - **Karma:** At least 35 tracked Karma; earlier balance is untracked.
-- **Nuyen:** Current balance unresolved; last stated 655,000 nuyen before unpriced November 19 knowsoft purchases.
+- **Nuyen:** Current balance unresolved; last stated 655,000 nuyen before unpriced November 19 knowsoft purchases and the confirmed 6,000-nuyen December 3 micro-transceiver debit.
 - **Karma Pool:** Not recorded.
-- **As of:** 2026-11-21 balance-summary review. Latest event reviewed: 2026-11-19; reversed proof-of-funds deduction is not a spend.
+- **As of:** 2026-12-03 closeout review; confirmed events applied once; no new advancement award or salary received. Earlier balance assumptions and initialization dates remain in the ledger.
 <!-- /current-pc-balances:v1 -->
 
 This is the current tracking summary, not a new award or a reconstruction of missing finances. Keep its qualifications with the values. Update this section and the dated history together for every confirmed award, expense or correction, during or between sessions; apply each event once. See [balance maintenance](README.md#balance-maintenance).
@@ -44,6 +46,11 @@ This is the current tracking summary, not a new award or a reconstruction of mis
 ![Kurgan, GM-confirmed crew portrait crop](../assets/images/Kurgan-Crew-Portrait-2026-07-16.png)
 
 *Preferred visual reference: the third figure from screen-left in the crew portrait, cropped from the GM-identified left-to-right lineup.*
+
+## December 3 — Current Update
+
+Disguised himself and Kilimanjaro as workmen carrying a ladder; assisted the atrium hiding-place sketch. Mevin secured his offer letter and temporary Nashville security assignment. He began patrols and heard a briefing about possible Cross Archangels, not confirmed presence. Bought three micro-transceivers for 6,000¥; no bug fabrication or planting occurred. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 
 ## Visual Profile (Image-Generation Reference)
 
@@ -87,6 +94,8 @@ Active player character and the crew's cyber-samurai.
 
 ## Karma And Nuyen Ledger
 
+- **2026-12-03:** Confirmed micro-transceiver purchase: −6,000¥ for three units. Before/after cash balances remain unresolved: last stated 655,000¥ minus unpriced November 19 knowsoft costs minus this 6,000¥ debit. No invented cash total or refund; see session for base-price versus transaction discrepancy. No advancement Karma or salary award. [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) above. Entries below are dated history; an old subtotal is not the current balance.
 
 - **2026-11-19 — Princeps buyer reconnaissance:** **35 → 35 tracked Karma**, no award. Four knowsoft selections; procurement/purchase pricing was hand-waved and not fully reconciled. Do not enter an invented debit. The 250,000¥ credstick remained proof of funds; the proposed deduction was reversed.
@@ -117,6 +126,8 @@ For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) abo
 
 ## Relevant Sessions
 
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — corporate-host entry, offer letters and first security duty; no award.
+
 - [2026-11-19](../Sessions/2026-11-19.md) — accompanied Mevin as security backstop, selected knowsofts, and left with an unresolved pricing/delivery accounting; no award.
 - [2026-11-12](../Sessions/2026-11-12.md) — planned local infiltration, supplied Mevin’s disguise, stated funds and clarified lack of current mayoral capacity.
 
@@ -133,6 +144,8 @@ For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) abo
 - [2026-10-22](../Sessions/2026-10-22.md) — banished the shedim with the final shotgun pass, broke Curtis's compulsion with Karma, captured the surviving Humanis guard, and helped close out the evidence sale. **+12,000¥, +8 Karma.**
 
 ## Sources
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — archived transcript and timestamp anchors on that page.
 
 - [Session 2026-11-19](../Sessions/2026-11-19.md) — archived transcript and timestamp anchors on the session page.
 - [Session 2026-11-12](../Sessions/2026-11-12.md) — archived transcript and timestamp anchors on the session page.

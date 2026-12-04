@@ -4,7 +4,7 @@ type: entity
 visibility: player-safe
 status: active
 first_session: 2023-04-06
-last_updated_session: 2026-11-12
+last_updated_session: 2026-12-03
 canon_status: canonical-name
 confidence: medium
 aliases:
@@ -14,8 +14,9 @@ aliases:
   - Cindy Liu Jenkins
 tags: [npc, knowbot, matrix, cindy, canonical, objective-dossier]
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-16
+generated_at: 2026-12-04
 sources:
+  - ../Sessions/2026-12-03.md
   - GM ruling, New Cindy GM Interaction Thread, 2026-11-16 (Crowd Behavior Analysis 8 and Crowd Behavior Shaping 8 as Swiftwing-added Active Skills; Faux Persona vs five-nuyen synth track; the shy-of-live premise)
   - GM approval, New Cindy GM Interaction Thread, 2026-11-16 (approved the two crowd Active Skills; approved integrating Cindy's media-landscape scan onto the wiki: the audience machine, channel variants, economics of fandom, and the feed-versus-room shape of her isolation)
   - GM ruling, New Cindy GM Interaction Thread, 2026-11-16 (recording career: three albums with three engineered singles each, released one at a time to drive hype; Nashville LTG underground scale; jingle clients SoyCorp Meatlets and the Augmented Beef and Bacon Social Club; Swiftwing owns masters, technical rights, name and image)
@@ -31,11 +32,18 @@ sources:
   - GM ruling, Cindy GM Interaction Thread, 2026-11-09 (frame core 9 and downstream stats, damage/reboot, Willpower)
   - GM ruling, Cindy GM Interaction Thread, 2026-11-09 (derived mental attributes = ceil(frame core / 2); Willpower raised 3 to 5; skill package copied from the core rulebook Combat Decker, printed p. 67)
   - GM ruling, New Cindy GM Interaction Thread, 2026-11-10 (virtual pop-star origin; Ale 8 paid endorsement; name authority)
+
 ---
 
 # Cindy Lou Jenkins
 
 ![Cindy Lou Jenkins](../assets/images/CindyLou_Avatar3.jpg)
+
+## December 3 — Current Update
+
+Obtained multiple public Matrix feeds for Darla’s Princeps-sponsored benefit; can monitor all simultaneously and support later recording/identity-correlation analysis. No completed private recording, corporate account, hardware move or repeater deployment is established. Mevin’s support Electronics check had one success; her feed effort received four per GM. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 

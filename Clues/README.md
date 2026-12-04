@@ -4,10 +4,10 @@ permalink: /Clues/
 type: index
 visibility: player-safe
 status: active
-updated: 2026-11-19
+updated: 2026-12-03
 tags: [leads, clues, open-threads]
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 sources:
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
 ---
@@ -26,27 +26,32 @@ It is not a complete evidence dump. A lead belongs here when it is still actiona
 
 ## Active high-value leads
 
-### Research Claude and handle Princeps cover applications
+The December 3 entry supersedes older pending-application/access posture in dated leads below. Historical terminal and concert-planning notes remain for provenance; actual access and venue are now established.
 
-**Status:** **touched — buyer reconnaissance prepared; prior applications pending**
+### Princeps security infiltration and concert surveillance
 
-**Last touched:** [Session 2026-11-12](../Sessions/2026-11-12.md)
+**Status:** touched — three offer letters secured; first duty underway.
+**Last touched:** [Session 2026-12-03](../Sessions/2026-12-03.md).
 
-**Connected pages:** [Operation Kill the Dragon](../Arcs/Operation-Kill-the-Dragon.md), [Claude August](../NPCs/Claude-August.md), [Princeps](../Factions/The-Princeps-Group.md), [Nashville satellite office](../Locations/Princeps-Nashville-Satellite-Office.md)
+Curtis, Kurgan and Kilimanjaro now have local temporary security postings after Mevin’s corporate-host edits. Curtis has limited building-rigger access; the others patrol. Earlier pending-application planning is superseded.
 
-Mevin researched the local office and prepared to approach as a private-security equipment buyer. Kurgan completed his disguise; Mevin bought a rating-6 Miltech Manufacturers knowsoft for 17,000¥. No visit, hire, employee replacement or attack occurred. The existing applications are not resolved.
+**New:** unidentified surveillance nest opposite the concert; possible Cross Archangels in a separate security briefing (not confirmed and not linked to the nest); unexplored deeper nested node.
+**Touched:** Cindy’s simultaneous public feeds, rough atrium hiding-place sketch.
+**Prepared, not completed:** three purchased micro-transceivers; no bug modification or placement and no repeater deployment.
+**Unresolved:** office floor 14 versus GM-stated 17; 6,000¥ actual purchase charge versus 3,000¥ core base price, multiplier basis unstated.
 
-**Next actions:** enter through a credible buyer meeting, settle supporting company/identity details and proof-of-funds allocation, learn staffing and network access, then choose an infiltration method. **Efficient Solutions** is a suggested cover name; discussed 50,000¥/250,000¥ balances are not spending. Cindy’s remote-employment/CEO role and expanded in-world MSP access remain proposals, not acquired access.
+**Next actions:** identify watchers, assess warning, prepare bug opportunity and choose whether to revisit the deeper node.
+
 
 ### Investigate Princeps’s upcoming Nashville concert
 
-**Status:** **new — public event lead**
+**Status:** touched — venue established; security infiltration underway.
 
-**Last touched:** [Session 2026-11-12](../Sessions/2026-11-12.md), 22:11–22:12
+**Last touched:** [Session 2026-12-03](../Sessions/2026-12-03.md).
 
-The GM established an outdoor Princeps-sponsored concert in Nashville within the next few weeks. Venue, date and performers were not specified. The event timeline continues independently of the crew’s self-directed operation.
+Darla LeDoux’s Princeps-sponsored benefit is a street event at the intersection outside the office tower, with Claude expected to appear. Cindy has multiple public feeds; three crew members have security postings. Exact in-world date remains unspoken (four days, later about 72 hours, before first duty advanced).
 
-**Next action:** learn the event details and decide whether outreach, observation or media/influence opportunities help the operation. No artist approach, booking or Cindy comeback was arranged.
+**Next action:** monitor preparations, identify the watchers, and choose whether/how to plant the purchased bugs. No attack or bug placement is complete.
 
 ### Recover the Sandusky evidence from the Ring of Fire
 

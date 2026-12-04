@@ -3,11 +3,12 @@ title: Mevin Kitnick
 type: player-character
 visibility: player-safe
 status: active
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 canon_status: canon
 confidence: medium
 tags: [pc, decker, active-crew, matrix]
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2026-11-19.md
   - ../Sessions/2026-11-12.md
   - PARTY_DOSSIER.md
@@ -29,7 +30,8 @@ sources:
   - GM-confirmed identification in the Player Characters crew portrait, 2026-10-07
   - GM-confirmed appearance details, 2026-10-07
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-21
+generated_at: 2026-12-04
+
 ---
 
 # Mevin Kitnick
@@ -39,8 +41,8 @@ generated_at: 2026-11-21
 <!-- current-pc-balances:v1 -->
 - **Karma:** At least 24 tracked Karma; earlier unspent and spent totals are unreconciled.
 - **Nuyen:** Derived 360,000 nuyen assuming personal funding; group reimbursement and unpriced expenses are unreconciled.
-- **Karma Pool:** Not recorded.
-- **As of:** 2026-11-21 balance-summary review. Latest event reviewed: 2026-11-19; 383,000 minus 23,000 equals 360,000, conditional on personal funding.
+- **Karma Pool:** Starting/remaining pool not recorded; 6 Karma explicitly spent on extra dice December 3 (3 + 3), separate from advancement Karma.
+- **As of:** 2026-12-03 closeout review; confirmed events applied once; no new advancement award or salary received. Earlier balance assumptions and initialization dates remain in the ledger.
 <!-- /current-pc-balances:v1 -->
 
 This is the current tracking summary, not a new award or a reconstruction of missing finances. Keep its qualifications with the values. Update this section and the dated history together for every confirmed award, expense or correction, during or between sessions; apply each event once. See [balance maintenance](README.md#balance-maintenance).
@@ -48,6 +50,11 @@ This is the current tracking summary, not a new award or a reconstruction of mis
 ![Mevin Kitnick, GM-confirmed crew portrait crop](../assets/images/Mevin-Crew-Portrait-2026-07-16.png)
 
 *Preferred visual reference: the screen-left figure in the crew portrait, cropped from the GM-identified left-to-right lineup.*
+
+## December 3 — Current Update
+
+Spliced the building-side cable with his burner deck and entered the Roman-fort-themed Princeps corporate host. Secured offer letters and temporary local security assignments for Curtis, Kurgan and Kilimanjaro. Discovered but did not enter a deeper nested node; no paydata or backdoor obtained. Helped conceal the cable damage (mostly hidden), coached onboarding and arranged Cindy’s feed/analysis support. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 
 ## Visual Profile (Image-Generation Reference)
 
@@ -122,6 +129,8 @@ Mevin is usually the crew member most responsible for:
 
 ## Karma And Nuyen Ledger
 
+- **2026-12-03:** Two explicit extra-dice spends: 3 + 3 = 6 Karma Pool / extra-dice Karma, each buying two dice. Starting and remaining Pool unknown; this is not −6 advancement Good Karma. No further paid die is established. Advancement tracked minimum 24 and conditional derived cash 360,000¥ unchanged; no award or salary received. [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) above. Entries below are dated history; an old subtotal is not the current balance.
 
 - **2026-11-19 — Princeps buyer reconnaissance:** no Karma award or payout recorded. Three knowsoft purchases: **23,000¥** (GM final total). Latest player-stated baseline: **383,000¥ − 23,000¥ = 360,000¥**, assuming personal funding; no separate chip-by-chip/current account reconciliation was stated. Two comped concert tickets; no contract.
@@ -161,6 +170,8 @@ Mevin's Matrix play style, as established so far, emphasizes:
 - Has access to **Ruby Falls**, the Chattanooga data haven maintained by the [Lookout Mountain Collective](../Factions/Lookout-Mountain-Collective.md).
 
 ## Relevant Sessions
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — corporate-host entry, offer letters and first security duty; no award.
 
 - [2026-11-19](../Sessions/2026-11-19.md) — completed buyer reconnaissance, recognized Pixel Sticks utilities in the premium catalogue, identified a hardwired terminal lead; no Princeps equipment purchase or award.
 - [2026-11-12](../Sessions/2026-11-12.md) — satellite-office legwork, disguised security-buyer cover, rating-6 knowsoft purchase; approach to the office remained next.
@@ -320,6 +331,8 @@ For the Mevin Decker Experience, use the following defaults unless the player su
 - **Pool automation note:** The Decker Experience auto-adds free Hacking Pool to tested rolls. Hacking Pool may be tied up during a run for Detection Factor reservation or IC suppression.
 
 ## Sources
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — archived transcript and timestamp anchors on that page.
 
 - [Session 2026-11-19](../Sessions/2026-11-19.md) — archived transcript and timestamp anchors on the session page.
 - [Session 2026-11-12](../Sessions/2026-11-12.md) — archived transcript and timestamp anchors on the session page.

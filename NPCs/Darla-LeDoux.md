@@ -4,14 +4,15 @@ type: entity
 visibility: player-safe
 status: active
 first_session: 2026-03-26
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 canon_status: canon
 confidence: medium
 tags: [npc, music-industry, current-arc]
 aliases: ["Darla Ledue"]
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 sources:
+  - ../Sessions/2026-12-03.md
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
   - ../Sessions/2026-11-19.md
   - "GM ruling, New Cindy GM Interaction Thread, 2026-11-17 (Bebop Cola is marketed by SoyCorp)"
@@ -19,9 +20,16 @@ sources:
   - memory/2026-04-02.md
   - ../Sessions/2026-05-07.md
   - ../Sessions/2026-05-28.md
+
 ---
 
 # Darla LeDoux
+
+## December 3 — Current Update
+
+The ticket locates her Princeps-sponsored benefit at the street intersection directly outside the Nashville office tower. She is promoting her return as “telling her truth” about corporate malfeasance/foreign influence; these are her public claims, not independently proved findings. Cindy obtained public event feeds. The concert has not yet occurred. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 

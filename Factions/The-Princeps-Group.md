@@ -5,13 +5,14 @@ visibility: player-safe
 status: active
 canon_status: canon
 confidence: high
-updated: 2026-11-13
+updated: 2026-12-03
 aliases:
   - Princeps
   - Princeps Group
   - Princeps Inc.
 tags: [faction, corporation, miltech, cas, huntsville]
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2026-11-12.md
   - ../Sessions/2026-10-29.md
   - Discord request, 2026-07-08
@@ -19,10 +20,17 @@ sources:
   - ../Sessions/Game-Date-Session-2064-03-01.md
   - ../Sessions/2026-08-27.md
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-13
+generated_at: 2026-12-04
+
 ---
 
 # The Princeps Group
+
+## December 3 — Current Update
+
+Mevin’s underground cable splice entered a Roman-fort-themed corporate host and changed the three cover applications into offer letters with local temporary security assignments. First duty began: Kurgan/Kilimanjaro patrol and Curtis has limited building-rigger access. No salary was received. The benefit is outside the Nashville office tower; a security briefing warns of possible Cross Archangels, not confirmed presence. A deeper nested node remains unexplored. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 

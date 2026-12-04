@@ -4,7 +4,7 @@ title: Sessions
 type: index
 visibility: player-safe
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 ---
 
 # Sessions
@@ -78,6 +78,8 @@ These pages are ordered by their in-world date and kept here as campaign data so
 - [(Game Date) Session - 2065-09-01](Game-Date-Session-2065-09-01.md)
 
 ## Current played-date sessions
+
+- [Session 2026-12-03](2026-12-03.md) — underground splice, offer letters, first security duty and unidentified watchers
 
 - [Session 2026-03-13](2026-03-13.md)
 - [Session 2026-03-19](2026-03-19.md)

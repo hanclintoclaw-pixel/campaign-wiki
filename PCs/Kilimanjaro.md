@@ -4,13 +4,14 @@ type: player-character
 visibility: player-safe
 status: active
 player: Abe
-last_updated_session: 2026-10-29
+last_updated_session: 2026-12-03
 canon_status: canon
 confidence: high
 aliases:
   - Kil-J
 tags: [pc, alternate-pc, starter-character, cyber-samurai]
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2026-10-29.md
   - ../Sessions/2026-09-03.md
   - ../Sessions/2026-09-10.md
@@ -19,11 +20,11 @@ sources:
   - ../Sessions/2026-10-01.md
   - ../Sessions/2026-10-08.md
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-21
+generated_at: 2026-12-04
 table_reference:
   schema_version: 1
   entity_kind: pc
-  as_of: '2026-11-22'
+  as_of: '2026-12-03'
   facts:
     identity:
       value: Kilimanjaro
@@ -38,13 +39,13 @@ table_reference:
       source_refs:
       - '#player-and-role'
     current_status:
-      value: Retained as Abe's PC on 2026-10-29.
+      value: Active PC; offer letter secured and temporary Nashville concert-security patrols begun.
       assertion_status: provisional
       qualifiers:
       - Earlier possible retirement is historical.
-      - Princeps vetting pending; not hired.
+      - Cover application altered by Mevin; no salary receipt recorded.
       source_refs:
-      - '#player-and-role'
+      - '#december-3--current-update'
     specialties:
       value:
       - Long-term surveillance
@@ -65,6 +66,7 @@ table_reference:
     current_balances: Current Karma and Nuyen
     history: Karma And Nuyen Ledger
 
+
 ---
 
 # Kilimanjaro
@@ -75,10 +77,15 @@ table_reference:
 - **Karma:** 13 awarded Karma tracked; earlier absolute balance is not reconstructed.
 - **Nuyen:** 0 nuyen GM-initialized tracked cash; earlier absolute balance unknown. The separate 12,000-nuyen future-character cache is not spendable cash.
 - **Karma Pool:** 1 die, refreshed October 29.
-- **As of:** 2026-11-21 balance-summary review. Zero cash initialized by GM instruction on 2026-11-21; no award, loss or transfer.
+- **As of:** 2026-12-03 closeout review; confirmed events applied once; no new advancement award or salary received. Earlier balance assumptions and initialization dates remain in the ledger.
 <!-- /current-pc-balances:v1 -->
 
 This is the current tracking summary, not a new award or a reconstruction of missing finances. Keep its qualifications with the values. Update this section and the dated history together for every confirmed award, expense or correction, during or between sessions; apply each event once. See [balance maintenance](README.md#balance-maintenance).
+
+## December 3 — Current Update
+
+Explored the public atrium disguised as a workman with Kurgan and sketched hiding places. His application became an offer letter and local concert-security posting; he began patrols. A briefing warned of possible Cross Archangels, but their presence is unconfirmed. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 
 ## Overview
 
@@ -124,6 +131,8 @@ At the end of [Session 2026-10-29](../Sessions/2026-10-29.md), Kilimanjaro remai
 
 ## Karma And Nuyen Ledger
 
+- **2026-12-03:** No advancement Karma, nuyen award or actual salary receipt. Advancement and cash totals unchanged; prior qualifications remain. [Session 2026-12-03](../Sessions/2026-12-03.md).
+
 For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) above. Entries below are dated history; an old subtotal is not the current balance.
 
 - **Tracked awarded Karma subtotal:** **13** (**5 + 8**, prior recorded awards); no earlier absolute balance is reconstructed.
@@ -146,6 +155,8 @@ For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) abo
 - Linked to the active crew through the completed rush job; accepted a reduced personal take to preserve goodwill.
 
 ## Relevant Sessions
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — corporate-host entry, offer letters and first security duty; no award.
 
 - [Session 2026-10-29](../Sessions/2026-10-29.md) — downtime, Tom's release/contact recruitment and the Princeps cover applications; careful research toward killing Claude. No new cash or advancement-Karma award.
 
@@ -173,6 +184,8 @@ For current figures, use [Current Karma and Nuyen](#current-karma-and-nuyen) abo
 </details>
 
 ## Sources
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — archived transcript and timestamp anchors on that page.
 
 - [Session 2026-10-29](../Sessions/2026-10-29.md) — archived transcript anchors recorded on the session page.
 

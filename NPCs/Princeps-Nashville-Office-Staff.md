@@ -4,20 +4,28 @@ type: entity
 visibility: player-safe
 status: active
 first_session: 2026-11-19
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 canon_status: canon
 confidence: medium
 aliases: ["Jason De Heymich", "Jason DeHimich", "Jacinda Hamich", "Darla Ledue"]
 tags: [npc, princeps, roster]
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 sources:
+  - ../Sessions/2026-12-03.md
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
   - /Volumes/carbonite/claw/data/cindylou/session-archives/2026-11-19/s2026-11-19.txt
   - ../Sessions/2026-11-19.md
+
 ---
 
 # Princeps Nashville Office Staff
+
+## December 3 — Current Update
+
+An unnamed administrative aide was seen meeting concert vendors; this does not establish she is Janis. No additional named staff member was introduced. **Floor discrepancy unresolved:** this page’s prior 14th-floor description conflicts with the GM’s 17th-floor statement at 21:21:51; neither is silently replaced. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 

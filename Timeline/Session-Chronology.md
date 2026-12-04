@@ -2,9 +2,9 @@
 title: Session Chronology
 type: timeline
 visibility: player-safe
-updated: 2026-11-19
+updated: 2026-12-03
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 ---
 
 # Session Chronology
@@ -118,6 +118,7 @@ Ordered by **played date**. The in-world column carries either a source date or 
 | 88 | [Session 2026-10-29](../Sessions/2026-10-29.md) | 2026-10-29 | one week after prior aftermath; exact calendar date/hour unspoken | provisional date; confirmed outcomes | Curtis fitted recovered armor to 6/4; Belmont/Buzz Pilot 2 confirmed; Kurgan took the shotgun and released Tom as a Level-1 informant. Three cover applications to Princeps submitted; careful research toward killing Claude chosen. No new cash/advancement-Karma award. Next session November 5. |
 | 89 | [Session 2026-11-12](../Sessions/2026-11-12.md) | 2026-11-12 | after prior downtime; one-day knowsoft procurement, exact date/hour unspoken | provisional date; confirmed preparation | Mevin, Curtis and Kurgan researched Princeps’s Nashville satellite office, prepared a private-security buyer cover and disguise, and purchased a rating-6 Miltech Manufacturers knowsoft for 17,000¥. No visit, hire, takeover or attack; no award. |
 | 90 | [Session 2026-11-19](../Sessions/2026-11-19.md) | 2026-11-19 | after prior downtime; exact campaign date/hour unspoken | provisional date; reconnaissance complete | Mevin and Kurgan completed the buyer meeting while Curtis watched outside. Mevin recognized Pixel Sticks utilities in Princeps’s premium catalogue; the crew identified a hardwired projector terminal as a possible entry lead and received two concert tickets. No Princeps equipment purchase, contract, break-in, hire or award. |
+| 91 | [Session 2026-12-03](../Sessions/2026-12-03.md) | 2026-12-03 | days before benefit; exact date/hour unspoken | relative timing only | Underground splice; three offer letters/local security postings; first patrols, Cindy public feeds and unidentified watchers. No payout or advancement award. |
 
 ## Read this sequence in plain English
 
@@ -149,6 +150,8 @@ Ordered by **played date**. The in-world column carries either a source date or 
 24. [Session 2026-11-12](../Sessions/2026-11-12.md) returns Mevin to the Claude operation and identifies the Nashville satellite office as the first local reconnaissance target. Kurgan disguises Mevin; a rating-6 Miltech Manufacturers knowsoft costs 17,000¥, with procurement reduced to one day. The stop is before the buyer approach. No exact in-world date/hour, completed hiring, corporate takeover, attack or new award was established. Projected infiltration months and concert lead-time weeks did not elapse.
 
 25. [Session 2026-11-19](../Sessions/2026-11-19.md) completes Mevin and Kurgan’s Princeps buyer reconnaissance, with Curtis outside on overwatch. Mevin recognizes the Pixel Sticks’ military-grade utilities in the premium catalogue; the crew spots a hardwired projector terminal as a possible access route and accepts two tickets to a Princeps-sponsored Darla benefit concert. No Princeps equipment purchase, contract, break-in, hire, employee recruitment, Karma award or payout is recorded. Exact in-world date/hour and the spellings/identity of the visitors remain unresolved.
+
+26. [Session 2026-12-03](../Sessions/2026-12-03.md) gains corporate-host access through an underground cable splice, converts three applications into offer letters and local temporary security assignments, and begins first duty. Cindy has public feeds; Curtis spots unidentified watchers. The GM said four days to the concert and later about 72 hours before moving to first duty; do not derive an absolute date. No salary or advancement award was received.
 
 ## Gaps and caveats
 

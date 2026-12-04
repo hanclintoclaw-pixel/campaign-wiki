@@ -5,7 +5,7 @@ visibility: player-safe
 status: active
 canon_status: canon
 confidence: medium
-updated: 2026-11-17
+updated: 2026-12-03
 aliases:
   - Cross Applied Technology
   - Cross Applied Technologies
@@ -14,6 +14,7 @@ aliases:
   - Cross
 tags: [organization, corp, cas, nashville, lafayette-tower, princeps-feud, seraphim]
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2024-02-01.md
   - ../Sessions/2024-02-08.md
   - ../Sessions/2026-08-27.md
@@ -29,10 +30,17 @@ sources:
   - "SR3 Target: Smugglers Havens (FASA 7215), p. 50"
   - ../NPCs/Claude-August-CAT-Dossier.md
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-17
+generated_at: 2026-12-04
+
 ---
 
 # Cross Applied Technology
+
+## December 3 — Current Update
+
+Princeps’s concert-security briefing identified Cross corporate special forces as the **[Archangels](Archangels.md)** and warned a team might disrupt the benefit. This is unconfirmed briefing intelligence, not observed presence, an established attack or identification of the surveillance nest across the street. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 

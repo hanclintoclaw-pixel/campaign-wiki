@@ -6,10 +6,11 @@ status: active
 canon_status: canon
 confidence: high
 tags: [npc, corporate, dragon, princeps, cas]
-updated: 2026-11-13
+updated: 2026-12-03
 aliases:
   - Lord August
 sources:
+  - ../Sessions/2026-12-03.md
   - ../Sessions/2026-11-12.md
   - ../Sessions/2026-10-29.md
   - Discord request, 2026-07-08
@@ -17,7 +18,8 @@ sources:
   - ../Sessions/Game-Date-Session-2064-03-01.md
   - ../Sessions/2026-08-27.md
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-13
+generated_at: 2026-12-04
+
 ---
 
 # Claude August
@@ -29,6 +31,12 @@ _Claude August's false human form._
 ![Claude's true form](../assets/images/Claude-August-True-Form-2026-07-08.png)
 
 _Claude's true form._
+
+## December 3 — Current Update
+
+His forthcoming rare Nashville appearance at Darla’s street benefit is the focus of unusually heavy security. The crew gained temporary security postings and discussed bugs; Claude was not encountered, bugged or attacked. Possible Cross interference is a briefing lead only. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 

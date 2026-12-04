@@ -2,9 +2,9 @@
 title: Current State
 type: dashboard
 visibility: player-safe
-updated: 2026-11-19
+updated: 2026-12-03
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 sources:
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
 ---
@@ -13,15 +13,19 @@ sources:
 
 ## Current Focus
 
-The active objective remains **[Operation Kill the Dragon](Arcs/Operation-Kill-the-Dragon.md)**. In **[Session 2026-11-19](Sessions/2026-11-19.md)**, [Mevin](PCs/Mevin-Kitnick.md) and [Kurgan](PCs/Kurgan.md) completed the Princeps buyer reconnaissance while [Curtis](PCs/Curtis.md) kept outside overwatch. Mevin recognized the Pixel Sticks’ utilities in Princeps’s premium catalogue; the crew identified a hardwired projector-control terminal as a possible physical-access route and received two concert tickets. **No Princeps equipment purchase, contract, break-in, hire or employee recruitment occurred; the earlier applications remain pending.**
+**[Operation Kill the Dragon](Arcs/Operation-Kill-the-Dragon.md): security infiltration is underway.** In [Session 2026-12-03](Sessions/2026-12-03.md), Curtis found underground access and Mevin spliced the building-side cable with his burner deck. Inside the Roman-fort corporate host, Mevin changed Curtis, Kurgan and Kilimanjaro’s applications into offer letters with temporary Nashville concert-security postings. Kurgan and Kilimanjaro began patrols; Curtis has limited building-rigger access. No salary, advancement award or attack on Claude occurred.
 
-Princeps headquarters are in [Huntsville](Locations/Huntsville.md); the [Nashville](Locations/Nashville.md) suite is a small sales/outreach/hiring-support footprint in a shared downtown tower. Public corridors reach its 14th-floor door, not its private interior. A Princeps-sponsored Darla LeDoux benefit concert was offered for “in one week” / “next Friday”; venue not stated. Joe Jack and the Heart Attack was named as an opening act with transcription uncertainty, and Hank Six as special guest.
+Cindy obtained public event feeds she can monitor simultaneously, with later analysis available; no corporate account or repeater was deployed. Three micro-transceivers were purchased (Kurgan −6,000¥); bugs have not been modified or planted. Mevin spent 6 Karma on extra dice, distinct from advancement Good Karma. A deeper nested host node was discovered but not entered; no paydata or backdoor was secured.
 
-Cindy as a remote employee, influence analyst, proxy controller or eventual CEO remains a set of proposals. She is still in her trailer with deliberately restricted commercial Matrix access; no corporate account or hardware move occurred. Company cover, staffing, proof-of-funds allocation and first infiltration route remain to be settled.
+**Immediate leads:** identify the surveillance nest Curtis saw across the street; assess the separate briefing about possible [Cross Archangels](Organizations/Archangels.md); prepare bug housings/placement if chosen. The watchers are not identified as Cross. Full building schematics remain unavailable; the atrium hiding-place sketch is only rough reconnaissance.
 
-The prior **[Humanis evidence retrieval](Arcs/Humanis-Evidence-Retrieval.md)** remains paid and closed. **[Tom Erlichman](NPCs/Tom-Erlichman.md)** is Kurgan’s released Level-1 [Humanis](Factions/Humanis.md) informant. The frozen corpse, shedim-return risk and original Johnson remain unresolved. No new cash or advancement-Karma award was recorded November 12.
+The benefit is a street event immediately outside the Princeps office tower, days away. The GM said four days and later about 72 hours before advancing to first duty; no fixed calendar date/hour is established. **Office-floor discrepancy unresolved:** older pages say 14th; December 3 GM statement says 17th.
+
+The Humanis evidence retrieval remains paid and closed; its unresolved fallout below is unchanged.
 
 ## Recent Runs / Follow-ups
+
+- **[Session 2026-12-03](Sessions/2026-12-03.md):** underground splice; offer letters and local security duty; Cindy public feeds; unidentified surveillance nest. No payout or advancement award.
 
 - **[Session 2026-11-19](Sessions/2026-11-19.md):** buyer reconnaissance completed; Pixel Sticks utilities matched to Princeps catalogue; hardwired projector terminal and concert tickets become leads. No Princeps equipment purchase, break-in or award; knowsoft purchases are recorded separately.
 - **[Session 2026-11-12](Sessions/2026-11-12.md):** Mevin returns; corporate succession/influence plans debated; satellite office researched; security-buyer cover and disguise prepared; one rating-6 knowsoft bought. Stop before the office approach.
@@ -43,7 +47,7 @@ The prior **[Humanis evidence retrieval](Arcs/Humanis-Evidence-Retrieval.md)** r
 - Current campaign year: **2066**.
 - **One week of downtime elapsed** in Session 2026-10-29 after the prior provisional late-May-2066-or-later aftermath. Exact calendar date and current hour were not stated. Do not convert this into a fixed date or dated shedim expiry.
 - The earlier McDonald's confrontation was placed at about **1 a.m.**; that is not the current clock time a week later. Princeps's projected hiring/vetting weeks have **not** been narrated as elapsed.
-- Current posture after November 19: the crew has visited the local office and left on good terms; its hardwired terminal, catalogue link and concert are actionable leads, not completed access or employment. Earlier applications by Curtis/Kurgan/Kilimanjaro remain pending. No exact in-world date/hour was stated. Do not assume concert timing beyond “in one week” / “next Friday” as spoken, or advance a campaign clock.
+- Historical posture after November 19 (superseded by December 3 access and employment): the crew has visited the local office and left on good terms; its hardwired terminal, catalogue link and concert are actionable leads, not completed access or employment. Earlier applications by Curtis/Kurgan/Kilimanjaro remain pending. No exact in-world date/hour was stated. Do not assume concert timing beyond “in one week” / “next Friday” as spoken, or advance a campaign clock.
 
 ## Post-Session GM Clarifications (2026-11-19)
 
@@ -51,7 +55,7 @@ The prior **[Humanis evidence retrieval](Arcs/Humanis-Evidence-Retrieval.md)** r
 - **Princeps R&D catalogue:** Mevin’s catalogue read included a miniaturised anti-air missile launch platform priced at **25,000,000¥**: premium corporate pricing for a high-level military item outside the crew’s buying range (post-session GM clarification, 2026-11-19, Cindy GM Interaction Thread). Recognition is not proof of sponsorship.
 - **Next Checks:** choose the terminal-return or concert approach; actual terminal access, concert venue/date and the attendance decision remain open. Gordon advertised a future concert appearance, not a completed encounter.
 
-## Immediate Leads
+## Earlier Leads — November 19 Planning (Historical)
 
 - **Princeps local entry:** follow up on the completed buyer meeting and hardwired terminal lead; settle proof-of-funds custody and supporting company/identity details before choosing any infiltration or employee-replacement approach. **Efficient Solutions** was a suggested cover name, not a recorded business launch.
 - **Cindy access:** decide participation and in-world MSP/identity/connectivity requirements; no upgraded account or move is complete.

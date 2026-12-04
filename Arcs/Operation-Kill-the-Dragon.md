@@ -2,13 +2,13 @@
 title: Operation Kill the Dragon
 type: arc
 visibility: player-safe
-status: active; buyer reconnaissance complete; terminal and concert leads
+status: active; security infiltration underway; concert pending
 first_session: 2026-10-29
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 canon_status: canon
 confidence: high
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 tags: [arc, princeps, claude-august, player-driven, infiltration]
 sources:
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
@@ -21,9 +21,13 @@ sources:
 
 ## Current State
 
-In [Session 2026-10-29](../Sessions/2026-10-29.md), **Curtis, Kurgan and Kilimanjaro** chose an ultimate objective: kill **[Claude August](../NPCs/Claude-August.md)**. Their method begins with patient research and possible employment-based infiltration of **[The Princeps Group](../Factions/The-Princeps-Group.md)**. In [Session 2026-11-19](../Sessions/2026-11-19.md), Mevin and Kurgan completed buyer reconnaissance, and Mevin recognized the Pixel Sticks’ degraded utilities in Princeps’s premium catalogue. This is a player-driven objective, not a paid contract or an attack already underway.
+In [Session 2026-12-03](../Sessions/2026-12-03.md), Mevin entered the Princeps corporate host through an underground building-side cable splice and changed Curtis, Kurgan and Kilimanjaro’s applications into offer letters and temporary Nashville concert-security assignments. First duty has begun: Kurgan and Kilimanjaro patrol; Curtis has limited building-rigger access. No salary has been received and Claude has not been attacked. This remains a player-driven operation, not a paid contract.
 
-All three submitted independent Matrix applications using customized existing false IDs. Vetting is expected to take weeks. **None is hired yet.** They agreed to wait for a good opportunity rather than rush into a suicidal assault. Mevin joined planning on November 12; Kilimanjaro and Kyron were absent that night. Their unplayed roles remain undecided.
+Cindy has multiple simultaneous public event feeds and can support later analysis. Three micro-transceivers were purchased (Kurgan −6,000¥); fabrication and planting remain undone. Mr. Clean/Waddles repeater deployment remains proposed. Mevin found but did not enter a deeper nested node and obtained no paydata or backdoor.
+
+Curtis spotted unidentified watchers across the street. A separate security briefing warned of possible Cross Archangels; neither presence nor a link to the watchers is confirmed. The benefit is in the street outside the office tower, days away; exact in-world date/hour remains unspoken. Existing 14th-floor records conflict with the GM’s 17th-floor statement on December 3.
+
+Earlier reconnaissance and proposals below are dated history, not the current pending-application state.
 
 ## Post-Session GM Clarification (2026-11-19)
 
@@ -40,12 +44,12 @@ All three submitted independent Matrix applications using customized existing fa
 
 ## Next Actions
 
-1. Follow up on the buyer meeting and decide whether/how to investigate the hardwired projector terminal; a return visit and actual network access are not established.
-2. Decide whether to attend the Princeps-sponsored concert; venue and exact date remain unstated.
-3. Settle supporting company/identity details and allocation of proof-of-funds capital. **Efficient Solutions** is a suggested cover name; 50,000¥/250,000¥ are discussed balances, not recorded expenses.
-4. Learn staffing, network access and whether a Matrix-only employee could work before choosing replacement/legitimate-hire tactics. Earlier applications remain pending.
-5. Decide Cindy’s participation and what in-world identity/MSP/broader connectivity she needs. No relocation, employee substitution or executive appointment occurred.
-6. Map board/succession leverage and Claude’s habits; preserve the company’s usefulness while deciding the eventual method.
+1. Identify the opposite-building surveillance nest without assigning it to Cross.
+2. Assess the possible Archangels warning and maintain the new security covers.
+3. Prepare and plant purchased bugs if chosen; Roman-emperor pins/merchandise are possible housings, not completed devices.
+4. Decide whether to revisit the deeper nested node or arrange a repeater for Cindy; neither is complete.
+5. Resolve floor 14 versus 17 and preserve relative event timing; exact calendar date remains unknown.
+6. Continue corporate leverage research before choosing any attack on Claude. No executive appointment, company takeover or Cindy hardware relocation has occurred.
 
 ## Resources And Rewards
 
@@ -57,6 +61,8 @@ One week of downtime elapsed before this pivot; hiring weeks are projected, not 
 
 ## Relevant Sessions
 
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — splice, three offer letters, first duty and unknown watchers.
+
 - [2026-11-19](../Sessions/2026-11-19.md) — buyer meeting completed; catalogue, terminal and concert leads; no contract or award.
 
 - [2026-11-12](../Sessions/2026-11-12.md) — Mevin returns; local office researched, buyer cover/disguise prepared and rating-6 knowsoft purchased. No visit, hire or attack yet.
@@ -64,6 +70,8 @@ One week of downtime elapsed before this pivot; hiring weeks are projected, not 
 - [2026-10-29](../Sessions/2026-10-29.md) — Tom released as an informant; applications submitted; “kill the dragon” chosen. Next play confirmed November 5.
 
 ## Sources
+
+- [Session 2026-12-03](../Sessions/2026-12-03.md) — archived transcript and timestamp anchors.
 
 - [2026-11-19](../Sessions/2026-11-19.md) — buyer meeting completed; catalogue, terminal and concert leads; no contract or award.
 

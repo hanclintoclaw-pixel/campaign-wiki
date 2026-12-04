@@ -5,18 +5,26 @@ visibility: player-safe
 status: active; buyer reconnaissance completed
 canon_status: canon
 first_session: 2026-11-12
-last_updated_session: 2026-11-19
+last_updated_session: 2026-12-03
 aliases: [Princeps Nashville Office, Princeps Satellite Office]
 tags: [location, nashville, princeps, infiltration]
 generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_at: 2026-12-04
 sources:
+  - ../Sessions/2026-12-03.md
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
   - ../Sessions/2026-11-19.md
   - ../Sessions/2026-11-12.md
+
 ---
 
 # Princeps Nashville Satellite Office
+
+## December 3 — Current Update
+
+The concert is a street event at the intersection directly outside the tower. Kurgan and Kilimanjaro explored the public atrium with workman cover and sketched hiding places. Curtis found underground cable access; Mevin spliced the building-side line and entered the corporate host, secured three offer letters/local security postings and disconnected without entering a deeper nested node. Cable damage is only mostly concealed. Curtis now has limited building-rigger access and spotted unidentified watchers opposite. **Unresolved floor discrepancy:** prior records say 14th; GM said 17th at 21:21:51. No ruling yet. Source: [Session 2026-12-03](../Sessions/2026-12-03.md).
+
+> Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
 ## Overview
 
