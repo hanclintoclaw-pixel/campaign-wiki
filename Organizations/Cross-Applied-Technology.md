@@ -25,9 +25,9 @@ sources:
   - "SR3 Portfolio of a Dragon (FASA 7122), p. 60"
   - "SR3 Man and Machine (FASA 7126), pp. 12, 53, 64, 89"
   - "SR3 Matrix (1995), pp. 155, 157"
-  - "SR3 State of the Art 2064, pp. 26, 33"
+  - "SR3 State of the Art 2064 (FanPro 25004), pp. 24-25 (the Seraphim profile; Gabriel/Michael commentary), p. 31 (agency table)"
   - "SR3 System Failure (FanPro 25014), pp. 35, 58, 86, 106"
-  - "SR3 Target: Smugglers Havens (FASA 7215), p. 50"
+  - "SR3 Target: Smugglers Havens (FASA 7215), p. 49 (Seraphim in the UGB)"
   - ../NPCs/Claude-August-CAT-Dossier.md
 generated_by: openai/gpt-6.1-sol
 generated_at: 2026-12-04
@@ -75,9 +75,10 @@ The player-facing [Seraphim File 7-AUGUST](../NPCs/Claude-August-CAT-Dossier.md)
 - **Matrix Technologies Division (MTD):** produces Cross's Matrix hardware and software lines. (SR3 Matrix, pp.155, 157)
 - **Cross Biomedical:** works in cultured neuralware and is described as a contender in nanoware. (SR3 Man and Machine, pp.64, 89)
 - **Cross Applied Electronics:** a named operating arm in *System Failure*. (SR3 System Failure, p.58)
-- **The Seraphim:** CAT's intelligence branch, described as an advanced corporate intelligence organization and listed in the CAS alongside DSI and ERLA. (SR3 State of the Art 2064, pp.26, 33; SR3 Target: Smugglers Havens, p.50)
+- **The Seraphim:** CAT's intelligence branch, described as one of the best-known corporate intelligence agencies and listed in the CAS alongside DSI and ERLA; officially a "special consulting services division" that also sells bodyguarding and security consultation. Attributed commentary reports the Seraphim working the Russian UGB against Ares. (SR3 State of the Art 2064, pp.24, 31; SR3 Target: Smugglers Havens, p.49)
+- **Archangels (table-side label):** no printed Cross unit is called the Archangels. The printed Seraphim is an intelligence branch with a legitimate consulting and bodyguarding front, and print reserves the archangel name for Novatech's Order of the Temple patronages. (SR3 State of the Art 2064, p.24; SR3 Threats 2, pp.107-108; GM ruling, Cindy GM Interaction Thread 3, 2026-12-04)
 
-The handout's use of the Seraphim name is consistent with the printed branch, but does not authenticate its fictional author, security program, or claims. (Seraphim File 7-AUGUST; SR3 State of the Art 2064, p.26)
+The handout's use of the Seraphim name is consistent with the printed branch, but does not authenticate its fictional author, security program, or claims. (Seraphim File 7-AUGUST; SR3 State of the Art 2064, p.24)
 
 ## Printed corporate background — SR3
 

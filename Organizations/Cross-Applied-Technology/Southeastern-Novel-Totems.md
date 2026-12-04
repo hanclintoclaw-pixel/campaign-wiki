@@ -16,7 +16,7 @@ sources:
   - "GM approval of this write-up as posted, New Cindy GM Interaction Thread, 2026-11-17"
   - "GM approval of the Witness totem draft as posted, New Cindy GM Interaction Thread, 2026-11-17"
   - "SR3 Magic in the Shadows (FanPro), pp. 24-25 (Christian Magic), pp. 162-163 (Idol totem entries)"
-  - "SR3 State of the Art 2064 (FanPro 25004), pp. 122-123 (Magic and Christianity), pp. 26, 33 (the Seraphim)"
+  - "SR3 State of the Art 2064 (FanPro 25004), pp. 120-121 (Magic and Christianity), pp. 24-25, 31 (the Seraphim)"
   - "SR3 Threats 2 (FASA 10652), pp. 102-109 (reborn Order of the Temple; Order of St. Sylvester)"
   - "SR3 Core Rulebook (FanPro), pp. 162-163 (totem structure, shamanic mask)"
   - "SR3 Man and Machine (FASA 7126), pp. 64, 89 (Cross Biomedical)"
