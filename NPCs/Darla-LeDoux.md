@@ -31,6 +31,37 @@ The ticket locates her Princeps-sponsored benefit at the street intersection dir
 
 > Earlier sections below preserve the pre-December-3 record; where they describe pending applications or untested access, the current update above supersedes that posture.
 
+## Upcoming Concert — Princeps Benefit
+
+- **Darla LeDoux** headlines a Princeps-sponsored, open-air benefit concert in downtown Nashville. It began as an outdoor Nashville concert planned for “the next few weeks”; its timeline continues independently of the crew’s plans. [Session 2026-11-12](../Sessions/2026-11-12.md)
+- **[Lewis Gordon](Lewis-Gordon.md)** advertised “Darla LeDoux live in concert,” “speaking her truth,” and offered Mevin and Kurgan two comped tickets. His “in one week’s time” / “next Friday” descriptions do not establish an exact calendar date. [Session 2026-11-19](../Sessions/2026-11-19.md)
+- **Special guest [Hank Six](Hank-Six.md)** is billed as appearing virtually from prison through a telepresence drone. Gordon also announced a personal appearance by [Claude August](Claude-August.md), CEO of [The Princeps Group](../Factions/The-Princeps-Group.md); this appearance has not yet occurred. The opening-act name transcribed as “Joe Jack and the Heart Attack” is uncertain and omitted from the flyer.
+- The ticket places the event at the street intersection immediately outside the shared downtown office tower housing the [Princeps Nashville Satellite Office](../Locations/Princeps-Nashville-Satellite-Office.md)—a street/block-party event, not an indoor concert in the Princeps suite. Anti-nonhuman-ownership protesters are expected. [Session 2026-12-03](../Sessions/2026-12-03.md)
+- **Security context:** preparations include unusually heavy security and high-end security deckers. A briefing warned of possible Cross Archangels disruption; this is an unconfirmed threat report, not an observed deployment. An unidentified surveillance nest watches from the opposite building; its affiliation is unknown. Gordon’s claims about fake threats from “untrustworthy Canadians” and resistance to foreign corporate malfeasance remain his framing, not established facts.
+- Kurgan and Kilimanjaro have temporary concert-security patrol postings; Curtis is seconded to building-security riggers. The crew’s covert preparations are not established as known to Darla or Princeps.
+
+**Unknown or unannounced:** exact calendar date, start time, street names, ticket price, beneficiary, capacity, admission restrictions, and event policies. The concert has not yet occurred.
+
+**Flyer concept art — not an encountered in-world handbill.** The billed performers, sponsor, and location follow the cited session record; this generated visual is a presentation mockup, not evidence that this exact flyer was printed or posted.
+
+![Concept-art street flyer for Darla LeDoux’s Princeps benefit concert; not an encountered handbill](/campaign-wiki/assets/images/Darla-LeDoux-Princeps-Benefit-Flyer.png)
+
+<!-- cindy-invented:particulars -->
+<details markdown="1">
+<summary>Invented visual particulars — Cindy’s concept art, not table fact; overridable. Click to expand</summary>
+
+- The singer’s posterized appearance, clothing, pose, guitar styling, stage lights, skyline, distressed-paper treatment, graffiti, sticker, and abstract chevron are generated design choices, not established descriptions of Darla or the venue.
+- The exact typography, layout, and slogans are mockup copy, not a claim that this handbill appeared in play. The quoted “speaking her truth” / concert billing and announced Claude August appearance are grounded in the cited sessions; all artwork around them is illustrative.
+- Body passages dependent on this invention: the concept-art label and image caption above; no campaign facts elsewhere on the page depend on these visual choices.
+
+</details>
+
+### GM notes — flyer concept
+
+- The concert billing, Princeps sponsorship, downtown Nashville street-intersection location outside the office tower, Hank Six virtual appearance, and announced Claude August appearance are established in the cited sessions.
+- No opening act, free admission, date, start time, ticket price, beneficiary, street name, capacity, or event policy is asserted in the image.
+- The generated design is a player-facing illustration only; it is not an encountered prop or proof of a physical flyer’s existence.
+
 ## Overview
 
 Up-and-coming country music star tied to the crew's current investigation into a hostile influence/manipulation network moving through Nashville's media layers.
