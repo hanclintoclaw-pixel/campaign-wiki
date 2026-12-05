@@ -67,3 +67,8 @@ The group reviews its origin story, formalizes Efficient Solutions, runs the Poi
 
 - `/Volumes/carbonite/claw/data/cindylou/cleaned/memory/10_consolidated/campaign/sessions/2062-01-20.md`
 - `scanned_session_2062-01-20.md`
+
+
+## Hank attribution note
+
+The Hank in this session's handwritten notes is **not yet attributed** to a place in the numbered Hank succession. The scanned numerals in this note set are unreliable for that purpose: the same material renders the name as Hank IT, Hank I, Hank II, Hank IV, HankIY and Honk It. Treat this as Hank-line material, not as evidence of **which** Hank. Reading rules, tier labels and the open GM questions are on **[The Hank Line](../Timeline/Hank-Lineage.md)**.

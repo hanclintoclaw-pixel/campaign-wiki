@@ -9,12 +9,13 @@ canon_status: canon
 confidence: medium
 aliases: ["Hank 6 (transcript rendering)"]
 tags: [npc, performer, concert]
-generated_by: openai/gpt-6.1-sol
-generated_at: 2026-11-19
+generated_by: dgx-spark/local-inference-lab/Qwen3.8-Flash-Next-NVFP4
+generated_at: 2026-12-05
 sources:
   - "GM ruling, Cindy GM Interaction Thread, 2026-11-19"
   - /Volumes/carbonite/claw/data/cindylou/session-archives/2026-11-19/s2026-11-19.txt
   - ../Sessions/2026-11-19.md
+  - "The Hank Line register: GM ruling, Cindy GM Interaction Thread 3, Discord, 2026-12-05"
 ---
 
 # Hank Six
@@ -37,11 +38,14 @@ The show was billed as **“Darla LeDoux live in concert,” “speaking her tru
 
 **Player-reported reaction:** Mevin specifically let genuine excitement show when Hank Six was mentioned; he failed to hide that he is a fan. This was not attributed to the whole crew.
 
-Hank Six has only this concert-lead scene recorded here.
+The concert-lead scene in [Session 2026-11-19](../Sessions/2026-11-19.md) is the only Hank Six appearance in the **surviving record**. That is a statement about the records, not about the character's history.
 
-## Naming Flag — GM Ruling Needed
+The numbered Hank succession runs deeper than what ever reached the wiki: the GM has attested a prior-party era in which an earlier Hank was met and expired, plus unrecorded adventures in which his grandson was the target or the Mr. Johnson. Unattributed Hank material also sits in the (Game Date) scanned notes. **Do not read this page as "Hank has appeared once."** See **[The Hank Line](../Timeline/Hank-Lineage.md)** for the succession, the acknowledged record gaps, and the open GM questions.
 
-See **[Darla LeDoux](Darla-LeDoux.md)**, headliner of the Princeps-sponsored benefit concert at which Hank Six is billed as special guest.
+## Related
+
+- **[The Hank Line](../Timeline/Hank-Lineage.md)** — the numbered Hank succession, the two acknowledged record gaps, and the open GM rulings. Hank Six's place in that line is unresolved.
+- **[Darla LeDoux](Darla-LeDoux.md)**, headliner of the Princeps-sponsored benefit concert at which Hank Six is billed as special guest.
 
 ## Sources
 

@@ -165,3 +165,14 @@ Ordered by **played date**. The in-world column carries either a source date or 
 - [Session index](../Sessions/README.md)
 - [Campaign Arc Index](Arc-Index.md)
 - [Session Archive Analysis](../Sessions/ARCHIVE_ANALYSIS.md)
+
+
+## Acknowledged record gaps
+
+Bands the GM has attested as having been played, where no session page, transcript, or scanned note survives. These are not blanks and they are not "nothing happened here." The events are acknowledged as real; the particulars are unavailable. Do not invent, fill, or "reasonably reconstruct" detail into a gap band — ask the GM.
+
+- **GAP-1 — Prior-party era, the first Hank IV.** A previous set of characters met **Hank IV**, who expired during those events. No record survives. GM attestation, Cindy GM Interaction Thread 3, 2026-12-05.
+- **GAP-2 — Unrecorded Hank IV (grandson) adventures.** The grandson **Hank IV** has been the target or the Mr. Johnson in a few different adventures whose records never reached the wiki. No record survives. GM attestation, same thread, 2026-12-05.
+- The **[Game Date](../Sessions/Game-Date-Session-2062-01-20.md)** scanned-note sessions carry real Hank material whose **attribution inside the succession is unresolved**. Read the lineage page before treating any of it as a particular Hank.
+
+The succession itself, the four evidence tiers, and the open GM rulings sit on **[The Hank Line](Hank-Lineage.md)**.

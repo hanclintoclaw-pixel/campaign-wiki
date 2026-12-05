@@ -53,3 +53,8 @@ A high-profile Nashville entertainment-industry figure: record producer, manipul
 ## Sources
 
 - `/Volumes/carbonite/claw/data/cindylou/cleaned/memory/wordpress_ingest/NPCs/npc-merle-graham.md`
+
+
+## The Hank line
+
+Merle Graham is the recorded figure who links Hank material across generations: he helped launch **Hank 4's** last three major comebacks, took young **Hank 5** under his wing, and owns the top three floors of **Hank 4 Tower**. How those recorded Hanks relate to the grandfather and grandson the GM has attested for the current line is **unresolved** — the GM has not ruled that they are the same men. See **[The Hank Line](../Timeline/Hank-Lineage.md)**.
