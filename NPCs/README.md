@@ -68,7 +68,7 @@ Published SR3 character/contact models, not campaign NPCs unless the GM adopts t
 - [Colonel Earl Stryker / Dead Soldier](Earl-Stryker.md)
 - [Core 7](Core-7.md)
 - [Darla LeDoux](Darla-LeDoux.md) — name confirmed by GM ruling, 2026-11-19
-- [Hank Six](Hank-Six.md) — billed telepresence performer; concert lead; place in the numbered Hank succession unresolved, tracked on [The Hank Line](../Timeline/Hank-Lineage.md)
+- [Hank Six](Hank-Six.md) — billed telepresence performer; concert lead
 - [Janis](Janis.md) — Princeps Nashville office part-time secretary
 - [Lewis Gordon](Lewis-Gordon.md) — Princeps North Central CAS new-business salesman
 - [Princeps Nashville Office Staff](Princeps-Nashville-Office-Staff.md) — provisional roster; identity collisions unresolved

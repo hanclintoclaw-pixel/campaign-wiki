@@ -5,9 +5,10 @@ visibility: gm-only
 status: active
 canon_status: mixed
 parent_page: index.md
-tags: [timeline, npc-family, music-industry, record-gap, unresolved]
+tags: [timeline, npc-family, music-industry, record-gap, attribution-note]
 sources:
   - "GM ruling, Cindy GM Interaction Thread 3, Discord, 2026-12-05"
+  - "GM attestation, Cindy GM Interaction Thread 3, Discord, 2026-12-05"
   - ../Sessions/2026-11-19.md
   - ../NPCs/Hank-Six.md
   - ../NPCs/Merle-Graham.md
@@ -19,112 +20,119 @@ generated_at: 2026-12-05
 
 # The Hank Line
 
-This register preserves the GM-attested Hank family history alongside the surviving encounters, without treating either as an already-resolved succession. **In this campaign, absence of record is not absence of history.** Slots keep identities separate until the GM connects them; their order does not assert a complete family tree.
+**GM-RULED (2026-12-05)** — The lineage is settled: elder Hank IV, his son Hank V, and Hank V's son, the younger Hank IV. The younger Hank IV is the billed telepresence performer. The repeated numeral is inherited, not an unresolved succession error.
 
-Every claim below carries one of four tier labels, and they are not interchangeable: **GM-ATTESTED (no surviving record)**, **TABLE-WITNESSED**, **RECORDED BUT UNATTRIBUTED**, **OPEN — GM TO RULE**.
+**In this campaign, absence of record is not absence of history.**
+
+## Evidence tiers
+
+Use exactly these five claim tiers, strongest first:
+
+- **GM-RULED (2026-12-05)** — settled by the GM's ruling.
+- **GM-ATTESTED (no surviving record)** — played history attested by the GM without a surviving record.
+- **TABLE-WITNESSED** — witnessed in a surviving session record.
+- **RECORDED, ATTRIBUTION PENDING** — surviving material whose specific referent remains unassigned.
+- **OPEN — GM TO RULE** — genuinely unresolved questions.
+
+Apply labels to claims, not instructions. A ruling can assign a recorded name without changing the source's wording.
 
 ## Reading rules
 
-1. **Surface form is not identity.** “Hank 4”, “Hank IV” and “Hank Six” are renderings, not proof of who is standing there. Preserve a source’s spelling without treating it as an identity ruling.
-2. **Resolve by context.** Use era, relation, role — target versus Mr. Johnson — and behavioural tells together. Never resolve identity from the number alone.
-3. **Scanned numerals are OCR-unsafe.** The same handwritten note set renders the name as Hank IT, Hank I, Hank II, Hank IV, HankIY and Honk It. A numeral in a scan cannot settle identity.
-4. **A missing page licenses nothing.** Do not invent, fill, or “reasonably reconstruct” events inside a gap band. Ask the GM; retain the absence rather than replacing it with plausible particulars.
-5. **Keep evidence and questions separate.** State table-witnessed facts flatly. Unresolved questions are GM material to spend, not evidence that the witnessed encounter is doubtful.
+1. **Surface form is not identity.** Preserve "Hank 4", "Hank IV", "Hank 5" and "Hank 6" as recorded; use the GM's assignments rather than deriving people from numerals.
+2. **Resolve by context.** Check era, relationship, role and behaviour together. A number alone cannot identify an encounter.
+3. **Scanned numerals are OCR-unsafe.** Never use a scanned numeral to settle a generation; retain the uncertainty.
+4. **A missing page licenses nothing.** Do not reconstruct missing scenes, circumstances or adventure particulars. Ask the GM.
+5. **Keep evidence and questions separate.** State witnessed events plainly. Put remaining questions in the open list; do not let them cast doubt on settled identities.
 
-## The succession
+## The settled lineage
 
-### Slot 1 — The grandfather
+**GM-RULED (2026-12-05)** — The GM's ruling, verbatim:
 
-**GM-ATTESTED (no surviving record)**
+> 1 - The billed performer is Hank 4. The game date is the older character era.
+>
+> Hank IV is an inherited name, and all printed era Hank mentions are part of the lineage.
+>
+> The death of Hank IV left his legacy to his son, Hank V, who has never appeared 'on-screen'. The current players/characters are aware of the 'in-world' death of Hank IV as it was broadcast publicly.
+
+**Attribution note — Cindy's derived reading, not the GM's words.** The ruling places all printed-era Hank mentions inside the one lineage but does not itself name which printed-era numeral is which man. Mapping printed-era "Hank 4" onto the elder and printed-era "Hank 5" onto the son follows from two things: the elder died and the legacy passed to his son, and Merle Graham's record has him taking *young* **Hank 5** under his wing while launching the established **Hank 4**'s comebacks — which puts them one generation apart in that order. Treat that mapping as the GM's ruling applied, and ask before spending it as fact. It is on the open list below.
+
+### Generation 1 — Hank IV, the elder
+
+**GM-ATTESTED (no surviving record)** — The earlier attestation remains binding:
 
 > In the distant past, a previous set of characters played in this campaign met Hank IV, who expired during those events.
 
-This is the GM’s attestation of actual campaign play, not a proposed backstory. No session page, transcript or scanned note survives. Preserve both the meeting and the death as attested history without supplying their circumstances. The missing record does not make either event hypothetical.
+**GM-RULED (2026-12-05)** — This is the printed-era star, the elder Hank IV. His death was publicly broadcast, and the current players and characters know he died. That knowledge does not supply the circumstances of the prior party's encounter.
 
-### Slot 2 — The grandson
+**RECORDED, ATTRIBUTION PENDING** — In [Merle Graham's record](../NPCs/Merle-Graham.md), the "Hank 4" whose last three major comebacks Merle launched is read as this elder. The newly renovated Hank 4 Tower, whose top three floors Merle owns, belongs to this printed/legacy attribution.
 
-**GM-ATTESTED (no surviving record)**
+### Generation 2 — Hank V, the son
+
+**GM-RULED (2026-12-05)** — Hank V is the elder's son, inherited his legacy, and is the younger Hank IV's father. He has never appeared on-screen: no played scene is being claimed for him.
+
+**RECORDED, ATTRIBUTION PENDING** — The young "Hank 5" whom Merle Graham took under his wing is read as Hank V. The archived [Late January Headlines](../Clues/Late-January-Headlines.md) snapshot likewise concerns him: a rising young Nashville performance artist with the interactive album *Digital Range*. Its simsense-manipulation rumours, otaku speculation and possible fabrication by outside interests remain rumours and speculation, not established explanations. An archived mention is not an on-screen appearance.
+
+### Generation 3 — Hank IV, the younger
+
+**GM-ATTESTED (no surviving record)** — The earlier attestation:
 
 > His grandson is Hank IV, a spoiled brat of a child who uses his family connections to stay famous.
 
 > In sessions whose records never made it into your records, Hank IV has been either the target or the Mr. Johnson for a few different adventures.
 
-The grandson’s involvement in several adventures is attested; their individual particulars are unavailable. Target and Mr. Johnson are both attested roles, not enough information to reconstruct an adventure list.
+**GM-RULED (2026-12-05)** — This grandson is Hank V's son and the billed telepresence performer. Keep his inherited name, Hank IV, without rewriting the surviving billing.
 
-**OPEN — GM TO RULE** — Both men carry the numeral IV in the GM’s own ruling text. Whether that is deliberate inheritance of a stage name or a typing slip for a different numeral remains unresolved. Do not silently correct either occurrence or assign the grandson another number.
+**TABLE-WITNESSED** — The table heard "Hank, Hank 6, the telepresence drone" promoted as a special guest star at the Princeps-sponsored Darla LeDoux benefit, "appearing virtually from prison." The witnessed event was the ticket offer and billing, not a performed concert.
 
-### Slot 3 — The billed performer
-
-**TABLE-WITNESSED**
-
-**Hank Six**, rendered “Hank 6” in the transcript, was **billed** as “special guest star” of the Princeps-sponsored Darla LeDoux benefit concert, “appearing virtually from prison” through a telepresence drone. The benefit has not been played yet: what the table witnessed was the offer of tickets and the billing, not a performance.
-
-The GM’s standing lines on him are:
+**TABLE-WITNESSED** — The GM's standing lines were:
 
 > he's bigger than ever. Ever since he went into the joint, these kids can't get enough
 
 > a national treasure.
 
-Mevin let genuine excitement show and failed to hide that he is a fan. That reaction belongs to Mevin alone; it is not a crew-wide preference.
+**TABLE-WITNESSED** — Mevin showed genuine excitement and failed to hide being a fan; this was his reaction, not a crew-wide preference. Sources: [Session 2026-11-19](../Sessions/2026-11-19.md) and [Hank Six](../NPCs/Hank-Six.md).
 
-Sources: [Session 2026-11-19](../Sessions/2026-11-19.md) and [Hank Six](../NPCs/Hank-Six.md).
+## The scanned-note Hank material
 
-**OPEN — GM TO RULE** — This witnessed performer has not been assigned a relationship to either attested man. That unresolved relationship does not qualify or weaken the billing scene.
-
-### Slot 4 — The scanned-note Hank material
-
-**RECORDED BUT UNATTRIBUTED**
-
-The handwritten scanned-note sessions preserve real Hank play that has never been placed in the succession:
+**GM-RULED (2026-12-05)** — These handwritten sessions belong to the **older character era**: the previous set of characters, not the current crew. Their generation attribution remains unsettled.
 
 - [(Game Date) Session 2062-01-20](../Sessions/Game-Date-Session-2062-01-20.md)
 - [2062-02-02](../Sessions/Game-Date-Session-2062-02-02.md)
 - [2062-02-08](../Sessions/Game-Date-Session-2062-02-08.md)
 - [2064-08-15](../Sessions/Game-Date-Session-2064-08-15.md)
 
-Their surviving content includes a hunt for Hank’s whereabouts and a visit to his compound; a captured, hidden and medically stabilised Hank whom the crew studied because something was wrong with him; and a note that he smelled faintly of ammonia and that a mage read his aura as off.
+**RECORDED, ATTRIBUTION PENDING** — The same material renders the name as Hank IT, Hank I, Hank II, Hank IV, HankIY and Honk It. The pages remain `canon_status: provisional`, without recorded attendance.
 
-The notes also contain his own account that a man in a trenchcoat bit him; a will-power-draining venom; a producer talking him into playing a show for free; a countdown of days until Hank’s set during a festival-season operation; and, in 2064, a callback to Hank tower for a payout.
+**RECORDED, ATTRIBUTION PENDING** — Surviving incidents include a search for Hank and a compound visit; a captured, hidden, medically stabilised Hank studied because something was wrong; a faint ammonia smell and an aura read as off.
 
-None of this may be read as proof of **which Hank**. These pages remain `canon_status: provisional`, with no attendance recorded. Preserve the recorded incidents without using their numeral renderings to attach them to another slot.
-
-### Slot 5 — The printed/legacy record
-
-**RECORDED BUT UNATTRIBUTED**
-
-[Merle Graham](../NPCs/Merle-Graham.md) helped launch Hank 4’s last three major comebacks, took young Hank 5 under his wing, and owns the top three floors of the newly renovated Hank 4 Tower.
-
-The archived [Late January Headlines](../Clues/Late-January-Headlines.md) clue page tracks Hank 5’s rise as a young Nashville performance artist with the interactive album *Digital Range*. It also records rumours of simsense manipulation, otaku speculation and possible fabrication by outside interests. Preserve those as rumours and speculation, not established explanations.
-
-**OPEN — GM TO RULE** — Merle is the natural bridge between the recorded Hank material and the attested family, not a confirmed identity link. The GM has not ruled that these printed-era Hanks are the same men as the attested grandfather and grandson.
+**RECORDED, ATTRIBUTION PENDING** — Further notes preserve his account of a trenchcoated man biting him, will-power-draining venom, a producer persuading him to play a show for free, a festival-season countdown to his set, and a 2064 callback to Hank tower for a payout. Preserve these incidents without assigning them to any generation.
 
 ## Acknowledged record gaps
 
-**GM-ATTESTED (no surviving record)** — Two gap bands are acknowledged:
+**GM-ATTESTED (no surviving record)** — Two gap bands remain:
 
-- The prior-party era in which the grandfather was met and expired.
-- The unrecorded adventures in which the grandson was target or Mr. Johnson.
+- The prior-party encounter with the elder Hank IV and his death during those events.
+- The younger Hank IV's unrecorded target/Mr. Johnson adventures.
 
-These bands are mirrored as rows in [Session Chronology](Session-Chronology.md).
-
-**Handling rule:** acknowledged, not fabricated. Any detail that would make a gap band vivid must be asked for, not supplied. A chronology placeholder records missing history; it does not authorise a reconstructed scene.
+Keep these as acknowledged gaps in [Session Chronology](Session-Chronology.md). Do not populate either band with reconstructed scenes. The settled family tree supplies identity, not missing events.
 
 ## Table disclosure
 
-**TABLE-WITNESSED** — Only this tier is already safe to say in play: the billed telepresence guest spot, the prison appearance billing, the quoted standing lines, and Mevin’s own fan reaction.
+**GM-RULED (2026-12-05)** — The elder Hank IV's publicly broadcast death is public in-world knowledge the current characters already have. It is no longer wholly GM-side information.
 
-Everything else on this page stays GM-side until ruled. The register’s existence does not grant the players knowledge of the family history, the scanned incidents, or any legacy identity connection.
+**TABLE-WITNESSED** — The billing, the prison-appearance wording, the standing lines and Mevin's fan reaction are already table knowledge.
+
+Keep prior-party particulars, the unrecorded adventures and everything about the never-played Hank V generation GM-side. Do not turn this register's identity resolution or archived material into an unplayed character revelation.
 
 ## Open — GM to rule
 
-- Which Hank is the billed telepresence performer: is the grandson the same man as Hank Six, a later number in the line, or a different Hank again?
-- Do the (Game Date) scanned-note sessions belong to the current crew's earlier days, or to the previous set of characters?
-- Is the shared numeral IV for grandfather and grandson an inherited stage name or a transcription slip?
-- Are the printed-era Hank 4, Hank 5 and Hank 4 Tower the same lineage as the two attested men?
-- Does anything survive of how the grandfather died, and do the current players know there was an earlier Hank who died?
+- **OPEN — GM TO RULE** — Do printed-era "Hank 4" and "Hank 5" map to the elder and the son as the attribution note reads them?
+- **OPEN — GM TO RULE** — Which generation does the older-era scanned-note Hank material depict?
+- **OPEN — GM TO RULE** — What were the unrecorded target/Mr. Johnson adventures?
+- **OPEN — GM TO RULE** — What did the elder's death broadcast say, and how did the current characters encounter it?
+- **OPEN — GM TO RULE** — Are "Hank 6" and "Hank 5" in-world publicity renderings or scribe artifacts?
+- **OPEN — GM TO RULE** — Is the scanned-note producer who talked Hank into playing for free Merle Graham?
 
 ## How to use this page
 
-- When a Hank is raised at the table, name the tier you are speaking from.
-- When a Hank appears in a new session, add it to the slot it belongs in and cite the session page.
-- When the GM rules an open item, move the settled text into the relevant slot and retire that bullet rather than leaving a live question behind.
+Name the claim tier when consulting the register. Cite new encounters under the correct generation; leave unassigned material separate. Move answered questions into the relevant section and retire their open bullets. Preserve transcript wording even when a ruling settles whom it describes.

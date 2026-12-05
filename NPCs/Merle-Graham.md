@@ -57,4 +57,4 @@ A high-profile Nashville entertainment-industry figure: record producer, manipul
 
 ## The Hank line
 
-Merle Graham is the recorded figure who links Hank material across generations: he helped launch **Hank 4's** last three major comebacks, took young **Hank 5** under his wing, and owns the top three floors of **Hank 4 Tower**. How those recorded Hanks relate to the grandfather and grandson the GM has attested for the current line is **unresolved** — the GM has not ruled that they are the same men. See **[The Hank Line](../Timeline/Hank-Lineage.md)**.
+Merle Graham is the recorded figure who links Hank material across generations: he helped launch **Hank 4's** last three major comebacks, took young **Hank 5** under his wing, and owns the top three floors of **Hank 4 Tower**. **GM-ruled 2026-12-05:** all printed-era Hank mentions are part of the one lineage, so the printed-era Hank 4 is the elder of the line and printed-era Hank 5 is the son who inherited the legacy and has never appeared on-screen. Merle's relationship to each generation is still his own history, not a table fact. See **[The Hank Line](../Timeline/Hank-Lineage.md)**.

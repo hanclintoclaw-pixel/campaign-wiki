@@ -24,7 +24,7 @@ sources:
 
 **Hank Six**, rendered **Hank 6** in the transcript, is the telepresence drone performer billed as “special guest star” at the Princeps-sponsored Darla LeDoux benefit concert, “appearing virtually from prison.”
 
-**Canon scope:** GM-stated performer and appearance; uncertain billing transcriptions are explicitly unconfirmed below.
+**Canon scope:** table-witnessed billing and GM-stated standing lines only. Identity within the numbered Hank succession is deliberately not asserted on this player-safe page; it is ruled on the GM-facing register.
 
 ## Known Facts
 
@@ -40,11 +40,11 @@ The show was billed as **“Darla LeDoux live in concert,” “speaking her tru
 
 The concert-lead scene in [Session 2026-11-19](../Sessions/2026-11-19.md) is the only Hank Six appearance in the **surviving record**. That is a statement about the records, not about the character's history.
 
-The numbered Hank succession runs deeper than what ever reached the wiki: the GM has attested a prior-party era in which an earlier Hank was met and expired, plus unrecorded adventures in which his grandson was the target or the Mr. Johnson. Unattributed Hank material also sits in the (Game Date) scanned notes. **Do not read this page as "Hank has appeared once."** See **[The Hank Line](../Timeline/Hank-Lineage.md)** for the succession, the acknowledged record gaps, and the open GM questions.
+**Do not read this page as "Hank has appeared once."** The surviving record is thinner than the character's history: earlier Hank play exists that no session page, transcript, or scanned note preserves. The succession, the record gaps, and the GM's rulings on who this billed performer is are kept on the GM-facing register **[The Hank Line](../Timeline/Hank-Lineage.md)**; this page carries only what the table actually witnessed.
 
 ## Related
 
-- **[The Hank Line](../Timeline/Hank-Lineage.md)** — the numbered Hank succession, the two acknowledged record gaps, and the open GM rulings. Hank Six's place in that line is unresolved.
+- **[The Hank Line](../Timeline/Hank-Lineage.md)** — GM-facing register of the numbered Hank succession, its record gaps, and the GM's 2026-12-05 identity ruling.
 - **[Darla LeDoux](Darla-LeDoux.md)**, headliner of the Princeps-sponsored benefit concert at which Hank Six is billed as special guest.
 
 ## Sources

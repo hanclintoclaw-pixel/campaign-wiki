@@ -14,4 +14,4 @@
 
 ## Campaign registers (GM-facing)
 
-- [The Hank Line](../Timeline/Hank-Lineage.md) — numbered Hank succession, the four evidence tiers, the acknowledged record bands with no surviving session page, and the open GM rulings. `visibility: gm-only`; not yet wired into the live voice registry.
+- [The Hank Line](../Timeline/Hank-Lineage.md) — the settled three-generation Hank succession, the five evidence tiers, the acknowledged record bands with no surviving session page, and the residual GM rulings. `visibility: gm-only`; not yet wired into the live voice registry.
