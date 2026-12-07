@@ -49,3 +49,7 @@ generated_at: 2026-11-13
 ## See also
 
 - [Drones / Vehicles](../Vehicles/README.md)
+
+## Generic & reference
+
+- [Stuffer Shack (Typical)](Stuffer-Shack-Typical.md) — the corner convenience store; what a runner can actually buy at the counter, what is special-order, and what a clerk cannot sell you
