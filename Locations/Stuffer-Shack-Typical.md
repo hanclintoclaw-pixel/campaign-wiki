@@ -279,6 +279,10 @@ statistics and book-attributed setting facts are separate from these defaults.
 
 </details>
 
+## A Cheap Lunch
+
+Read [A Cheap Lunch at Stuffer Shack](Stuffer-Shack-Cheap-Lunch.md), a short street-level scene showing one possible visit.
+
 ## Sources
 
 - **SR3 Core Rulebook** — legal purchases and the corner Stuffer Shack, p.273;
