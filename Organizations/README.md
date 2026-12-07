@@ -17,3 +17,4 @@
 - [Nashville Police Department](Nashville-Police-Department.md)
 - [Enigma Machine](Enigma-Machine.md)
 - [School for Gifted Youngsters](School-for-Gifted-Youngsters.md)
+- [Stuffer Shack](Stuffer-Shack.md) — Nationwide convenience-store chain; the 2023 counterfeit “Stuffer Shack” insect-material case is kept separate from the legitimate chain
