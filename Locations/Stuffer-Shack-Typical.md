@@ -6,10 +6,10 @@ status: draft
 canon_status: mixed
 confidence: medium
 parent_page: Locations/README.md
-tags: [location, retail, stuffer-shack, equipment, sr3, shopping]
+tags: [location, retail, stuffer-shack, equipment, shopping, matrix-access]
 sources:
-  - "SR3 Core Rulebook pp.125, 129, 134, 256, 273, 295-296, 304-305"
-  - "SR3 State of the Art: 2064 p.34"
+  - "SR3 Core Rulebook pp.126-127, 131, 200, 207-208, 218, 273, 287, 290, 294-296, 304"
+  - "SR3 Matrix Companion (FASA 7909) — public-access terminals; Search Test Table"
   - "SR2-era Corporate Download (FASA 7125) p.141 — licensed as inspiration, not SR3"
 generated_by: openai/gpt-6.1-sol
 generated_at: 2026-12-07
@@ -17,170 +17,259 @@ generated_at: 2026-12-07
 
 # Stuffer Shack (Typical)
 
-Generic reference for what a **typical, legitimate** Stuffer Shack branch is like and what a
-runner can realistically buy off the shelf mid-session. Not a specific address. For our
-campaign's history with the chain — including the counterfeit insect-material operation that
-stole the name — see [Stuffer Shack](../Organizations/Stuffer-Shack.md).
+What a normal Stuffer Shack branch is like, what you can buy walking in, and what happens when
+you jack into a counter dataterm. This is the generic chain store, not a specific address. For
+campaign history with the name — including the counterfeit outfit that stole it — see
+[Stuffer Shack](../Organizations/Stuffer-Shack.md).
 
-## What a Stuffer Shack is
-**Confidence: printed rules and setting text.**
+## Quick Card
 
-The Stuffer Shack is the corner convenience store of the Sixth World, and the rules use it that
-way: characters drive to "the local Stuffer Shack" as the canonical example of a trivial errand
-(Core p.134), and a contact's everyday grievance can be "the decline in the quality of the
-soyshakes at his local Stuffer Shack" (Core p.256). A branch is never more than about a
-kilometre away in inhabited sprawl (*State of the Art: 2063*).
+- Convenience store on every corner. Open all night in most districts; one clerk and a cook.
+- If a piece of gear has **no Legality Code, costs less than a used car, and is listed as
+  Availability `Always`**, you can buy it here at printed price, cash, right now.
+- Anything with an Availability of the form **`N / time`** is a **special order** — the time is
+  how long you wait, not a fee.
+- Anything with a **Legality Code** or a **Street Index above ~1.5** is not on this shelf.
+- Printed prices are legal retail. Paying cash does not erase the credit trail, the inventory
+  log, or the camera over the counter (Core p.273).
 
-The load-bearing line for this page is the legal-purchase rule: legal items at listed retail
-price are things "characters can probably pick up at the corner Stuffer Shack" (Core p.273).
-That is the mechanical permission behind every "can we buy it?" question below — and the same
-page warns that buying legally leaves credit trails, inventory records and possibly surveillance
-footage. A boring shopping trip is not necessarily an anonymous one.
+## Inside
 
-## The ruling to apply at the table
-**Confidence: printed equipment columns; stocking decisions are GM calls.**
+Tiled floor, buzz of a fat fryer, three kinds of coffee. Hot-food case under heat lamps, candy
+and cigarette racks by the register, magazine spinner, a bathroom down the hall that needs a key
+from the clerk. Six to eight booths along the window wall, counter stools facing the street.
+Bright lights, hard plastic seats, nobody hurries you out. A bank of **public dataterms** in the
+far corner under its own strip light, and a wall rack of blank chips and map chips near the
+register.
 
-Every gear row in SR3 carries Availability, Cost, Street Index and a Legality column. Read them
-as a three-way sort rather than a single yes/no:
+Branches are staffed by one or two clerks on a shift plus a cook. There is no security guard and
+no safe worth rushing. Aisle cameras are standard and the register has a **credstick verification
+reader**.
 
-| Sort | Marker | At a Stuffer Shack |
+### Booths
+
+Booths are free with any purchase and the staff leave you alone in them. Two-top booths seat two
+comfortably, the corner banquette seats four. Food stays hot under the lamps and the cook will
+re-plate a cold order without charge if you ask nicely. The corner booth faces the door — take it
+if you are waiting on someone.
+
+### Public dataterms
+
+Hard-wired **cyberterminals** — "tortoises." A keyboard, a viewing screen, a datajack plug or
+electrode pads, some with a vid-screen so a friend can watch over your shoulder.
+
+**Rates (GM default, tuned to printed Matrix access costs):**
+
+| Access | Price | Per minute |
 |---|---|---|
-| Shelf stock | Availability `Always`, Street Index ~1, no Legality Code | Fair to buy at listed retail price |
-| Ordered goods | Availability as `N / time` (e.g. `4/48 hrs`) | Special order; the time is the delay |
-| Restricted | Any Legality Code, or Street Index well above 1 | Permit needed, or it is not a convenience-store item |
+| Open dataterm bank, basic use | free with any purchase | — |
+| Standard sit-down terminal use | **10¥ per hour** (2¥ per 10 min) | ~0.2¥ |
+| Curtained runner's booth with jack and vid-screen | **25¥ per hour** (5¥ per 10 min) | ~0.4¥ |
+| Coin-fed street kiosk, no seat, no privacy | 1¥ per 5 min | 0.2¥ |
 
-"Legal" is not the same as "in a convenience store." A trauma patch is legal and a Street Index
-of 4, which is exactly the gap this sort is for. Prices listed are legal retail; Street Index is
-not a surcharge the clerk adds at checkout.
+That band sits on printed rates: public Matrix searching runs **0¥/10¥/25¥ per hour** for
+Simple/Standard/Detailed searches, and a decker's own secure-call sideline is **100¥ per caller
+per minute** (Core p.218) — the difference between a public terminal and a professional.
 
-## On the shelf
-**Confidence: verified SR3 equipment rows (`Always`, Legal, Street Index ~1).**
+## The Dataterm, At The Table
 
-These are the useful ones, with printed costs. The GM still decides whether a given branch
-carries them.
+**This is the part that matters when someone jacks in at a Stuffer Shack.**
 
-| Item | Retail | Why it matters |
-|---|---:|---|
-| Blank optical memory chip | Mp x 0.5¥ | Cheap portable storage; carries data, grants no skill |
-| Autonav map chip | 25¥ | Detailed city maps; needs Rating 2+ autonav in the vehicle |
-| Computer memory (non-cyber) | 20¥ x Mp | Bulk storage for a deck or rig |
-| Rope, 50 m | 125¥ | Ordinary rope, sold apart from climbing kits |
-| Ascent/descent harness | 75¥ | Separate line from the kit |
-| Ascent/descent kit | 250¥ | The full climbing set |
-| Rappelling gloves | 70¥ | Separate purchase |
-| Micro flare launcher | 50¥ | Flares are a separate line |
-| Micro flares | 75¥ | Assume no ammo included |
-| Pocket flashlight | 10¥ | Concealability 12 |
-| Large flashlight | 25¥ | Brighter, less concealable |
-| Binoculars | 100¥ | 50x; low-light +200¥, thermographic +250¥ |
-| Pager | 10¥ | One-way; no voice trace |
-| Handset cellphone | 50¥ | Cheapest legal phone |
-| Wrist-model cellphone | 100¥ | Flip-up screen variant 150¥ |
-| Wire cutters | 25¥ | Concealability 12, legal |
-| PANICBUTTON hook-up | 1,000¥ | Silent alarm installed at a premises |
-| ACT recordings (simpsense) | 2¥/minute | Cheap entertainment; Dir-X runs 90¥/minute |
+**You are safe.** Tortoise users **cannot be hurt by black IC or dumpshock** (Core p.208). Nobody
+flatlines you from a public terminal, and a bad result gets you dumped, not brain-damaged. This is
+why runners use them when the job is boring rather than illegal.
 
-*All rows: SR3 Core Rulebook pp.282-296.*
+**You are not anonymous.** A cyberterminal is a **registered** device: legitimate terminals
+identify themselves to the Matrix **at every step**. Your own cyberdeck has no Matrix identifier,
+which is exactly why deckers bring decks (Core p.200). A counter terminal is the safest place to
+be caught, and the worst place to be traced.
 
-Two nearby items are **not** shelf stock despite being legal and cheap: ration bars (10 days,
-30¥) and a survival kit (100¥) are both Availability `2/48 hrs`, and a catalyst stick (120¥) is
-`6/72 hrs` at Street Index 2 (Core p.296). Camping supply, not candy bar.
+**It is slow.** No cyberterminal exceeds **MPCP 4**, it cannot take Response Increase, and every
+program you run on it drops **1 Rating**. Search time **doubles** on a slow terminal and **triples
+in tortoise mode**. Anything with a deadline is done on a deck.
 
-*State of the Art: 2064* p.34 also establishes that cheap disposable micro-transceivers are sold
-"in packs of ten at the local Stuffer Shack" — useful to know a bug is deniable small change.
-That passage gives no price or profile: **[GM PRICE]**.
+**Bring a friend.** A **hitcher jack** (250¥, Availability 2/48 hrs) lets a second person jack in
+and shoulder-surf as your icon. Hitchers cannot touch your persona and get the same black-IC
+immunity, but they also cannot steer.
 
-## Chips: the judgment call
-**Confidence: printed SR3 table.**
+**Search rates** (Matrix Companion, Search Test Table): Simple TN 4, 1D6 hours, 0¥/hr. Standard
+TN 5, 2D6 hours, 10¥/hr. Detailed TN 8, 1D6+2 days, 25¥/hr. Knowledge skill 3-5 gives −1 and 6+
+gives −2; keeping a low profile costs **+2 TN**.
 
-The GM's instinct is right, and the books back it. Only the *blank* chip and the *autonav map
-chip* are `Always`. Every loaded soft has an acquisition time (Core p.296):
+**Phones are not safe.** Cellular providers — or anyone with access to their systems — can
+triangulate a phone that is simply switched **on** to within **5 meters** (Core p.287). And
+**decking cannot be done over cellular frequencies**. A phone in your pocket is a beacon; the
+terminal is the hardwired way in.
 
-| Type | Cost | Availability | Street Index |
-|---|---:|---|---:|
-| Linguasoft | Mp x 50¥ | 6/36 hrs | 1.25 |
-| Datasoft | Mp x 100¥* | 4/4 days | 1.25 |
-| Knowsoft | Mp x 150¥ | 5/4 days | 1.25 |
-| Activesoft | Mp x 100¥ | 6/4 days | 1.25 |
+**Use it for:** commlink pickups, checking a public feed, map and transit lookups, a legal
+personality lookup, meeting a fixer where there are witnesses, letting your decker work while you
+watch the door. **Do not use it for:** anything that leaves a record you do not want found, and
+anything where the host fights back and you need to fight back with it.
 
-Cost scales with memory size, and memory size scales with the skill, so a Rating 1 datasoft is a
-few hundred nuyen while a high-rating soft is a four-figure special order. Price and availability
-already push the good stuff off the rack without needing a house rule.
+## On The Shelf — Right Now
 
-Two further limits worth stating at the table (Core pp.295-296):
+Printed prices, all Availability `Always`, Legal, Street Index ~1 unless noted.
 
-- **A chip is not a skill you own.** Datasofts are pure information with no comprehension
-  attached. Knowsofts replicate Knowledge and Mental skills but need a chipjack or knowsoft link —
-  a bare datajack cannot read one. Activesofts need a **full skillwire system**, never supply
-  Combat Pool dice, and cannot cover magical skills at all.
-- **Slotting a soft overwrites the real thing.** Using a soft on a skill you already have replaces
-  your natural rating for as long as it is slotted.
-- Chips are burned into optical code chips with copy protection; second-generation copies are
-  worthless, so a "shared" chip does not spread. BTLs are a separate and genuinely dangerous
-  street category, not retail.
+| Item | Cost | Street Index | Page |
+|---|---|---|---|
+| Blank optical memory chip (OMC) | **0.5¥ per Mp** | 1 | 295 |
+| Autonav map chip (city) | **25¥** | 1 | 296 |
+| Pager (5 Mp text display) | **10¥** | 1 | 287 |
+| Handset cellphone (Device Rating 2) | **50¥** | 0.75 | 287 |
+| Wrist cellphone | **100¥** | 0.75 | 287 |
+| Earplug cellphone | **100¥** | 1.5 | 287 |
+| Pocket secretary | **2,000¥** | 1 | 287 |
+| Printer | **100¥** | 1 | 287 |
+| Extra computer memory (non-cyber) | **20¥ per Mp** | 0.75 | 287 |
+| Pocket flashlight | **10¥** | 1 | 290 |
+| Binoculars, 50x | **100¥** | 0.8 | 290 |
+| Wire clippers | **25¥** | 1 | 294 |
+| Rope, 50 m | **125¥** | 1 | 295 |
+| Ascent/descent harness | **75¥** | 1 | 295 |
+| Ascent/descent kit | **250¥** | 1 | 295 |
+| Rappelling gloves | **70¥** | 1 | 295 |
+| Micro flare launcher | **50¥** | 1 | 295 |
+| Micro flares | **75¥** | 1 | 295 |
+| Ration bars (10 days) | **30¥** | 1 | 295 |
+| Survival kit | **100¥** | 1 | 295 |
+| Squealer (alarm) | **100¥** | 2 | 294 |
 
-**Suggested rack rule:** a curated end-cap of low-rating datasofts and linguasofts is plausible
-flavour, but it is a GM stocking exception, not a printed exemption. High-rating knowsofts and
-any activesoft should stay special-order.
+**Add-on vision for binoculars/goggles:** low-light **+200¥** (Availability 4/48 hrs),
+thermographic **+250¥** (4/48 hrs), Street Index 1.25 (Core p.290).
 
-## Medical: not at the counter
-**Confidence: printed SR3 figures.**
+**Chip rack rule:** blank chips and map chips are shelf stock. Anything **already loaded** is a
+special order — see below. The rack holds empty media, not expertise.
 
-This is the section that stops a bad session assumption. Nothing here is shelf stock (Core
-pp.304-305):
+## Special Order — Ask The Clerk, Then Wait
 
-| Item | Retail | Availability | Street Index |
-|---|---:|---|---:|
-| Medkit | 200¥ | 2/24 hrs | 1.5 |
-| Medkit supplies (refill) | 50¥ | 2/24 hrs | 1.5 |
-| Stimulant patch | Rating x 25¥ | 2/24 hrs | 1 |
-| Antidote patch | Rating x 50¥ | 6/72 hrs | 2 |
-| Tranq patch | Rating x 20¥ | 4/48 hrs | 2 |
-| **Trauma patch** | **500¥** | **4/48 hrs** | **4** |
+Availability is printed as `Rating / delay`. The delay is the wait; pay printed price on delivery.
 
-A trauma patch is a Street Index 4, two-day acquisition item. A clerk cannot hand one over, and
-a branch that stocks them is doing something else. If the team needs them, they come from a
-pharmacy, a fixer or a hospital supply order.
+| Item | Cost | Availability | Street Index | Page |
+|---|---|---|---|---|
+| Medkit (expert system, Biotech 3) | **200¥** | 2/24 hrs | 1.5 | 304 |
+| Medkit supplies | **50¥** | 2/24 hrs | 1.5 | 304 |
+| **Trauma patch** | **500¥** | **4/48 hrs** | **4** | 304 |
+| Stimulant patch (max 6) | Rating × **25¥** | 2/24 hrs | 1 | 304 |
+| Tranq patch (max 10) | Rating × **20¥** | 4/48 hrs | 2 | 304 |
+| Antidote patch (max 8) | Rating × **50¥** | 6/72 hrs | 2 | 304 |
+| Respirator (hours of air; −2 Power and −1 Damage Level vs gas) | **500¥** | 4/48 hrs | 2 | 295 |
+| Nav-Dat GPS (position to 2 m, internal maps) | **700¥** | 6/48 hrs | 1 | 295 |
+| Jackstopper | **100¥** | 4/48 hrs | 2 | 294 |
+| Metal restraints | **20¥** | 4/48 hrs | 1 | 294 |
+| Plasteel restraints | **50¥** | 4/48 hrs | 1 | 294 |
+| Grapple gun | **450¥** | 4/36 hrs | 2 | 295 |
+| Grapple line (per 100 m) | **50¥** | 4/36 hrs | 2 | 295 |
+| Stealth grapple line + catalyst stick | **85¥**/100 m, stick **120¥** | 6/72 hrs | 3 | 295 |
+| Chemsuit | Rating × **200¥** | Rating/Rating days | 1 | 295 |
+| Hitcher jack (for a deck or the booth terminal) | **250¥** | 2/48 hrs | 1 | 304 |
+| Off-line storage | **50¥ + 5¥ per Mp** | 2/24 hrs | 1 | 304 |
+| Vidscreen display | **100¥** | 2/24 hrs | 1 | 304 |
 
-Worth knowing once they *do* have one (Core p.129): slapped over the heart it grants one extra
-Body Test to stabilize a dying character at Target Number 4 plus the rating of any dermal armour
-or blood filter — and it raises the chance of lasting ill effects. A stimulant patch clears stun
-boxes equal to its rating, then the damage comes back plus one extra box after 2D6 minutes, and
-magicians risk essence damage on a failed Magic Test (Core pp.125, 305). These are last-resort
-items, not healing.
+### Chips And Programs — Low Ratings Only
 
-## Food, brands and Aztechnology
-**Confidence: SR3 references plus explicitly SR2-era inspiration.**
+Price scales with memory, and memory scales with what the chip knows. So a low-rating chip is a
+few hundred nuyen and a high-rating one is a four-figure special order nobody stocks.
 
-SR3 establishes soyshakes and the Nuke 'em Burger. All food and drink prices are **[GM PRICE]**
-— the SR3 equipment tables do not list them, so nothing here is canonical.
+| Item | Cost | Availability | Street Index | Page |
+|---|---|---|---|---|
+| Datasoft (pure information) | Mp × **100¥*** | 4/4 days | 1.25 | 296 |
+| Knowsoft (Knowledge/Mental skills) | Mp × **150¥** | 5/4 days | 1.25 | 296 |
+| Linguasoft (languages) | Mp × **50¥** | 6/36 hrs | 1.25 | 296 |
+| Activesoft (Combat/Physical/Technical/Vehicle) | Mp × **100¥** | 6/4 days | 1.25 | 296 |
+| Virtual instructor chip | Mp × **100¥** | total Ratings/72 hrs | 1 | 296 |
+| Skillsoft jukebox (chip-switcher) | ports × Mp × **20¥** | 3/72 hrs | 1 | 296 |
+| Matrix program, Rating 1-3 | Size × **100¥** | 2/7 days | 1 | 304 |
+| Matrix program, Rating 4-6 | Size × **200¥** | 4/7 days | 1.5 | 304 |
+| Matrix program, Rating 7-9 | Size × **500¥** | 8/14 days | 2 | 304 |
+| Matrix program, Rating 10+ | Size × **1,000¥** | 16/30 days | 3 | 304 |
 
-**SR2-era inspiration, not SR3:** *Corporate Download* (FASA 7125) p.141 says roughly 60 percent
-of the products in a Stuffer Shack are Aztechnology-made and credits the chain with some
-27 billion nuyen a year worldwide, with the Hot Mama Nuke'em burger as its signature item. The
-GM has licensed second-edition flavour for this page; treat the Big A affiliation as texture
-rather than a rule. Our own record already has Curtis buying cheap malt liquor at a Stuffer Shack
-during the 2026-09-03 drunken-cover plan, with no price recorded.
+\* "More valuable data will cost more" (Core p.296) — the printed asterisk is the GM's lever for
+a chip that is worth more than its megapulses.
+
+**A slotted soft replaces you.** If a skillsoft duplicates a skill you already have, you use
+**only the soft's Rating** while it is accessed — your own ability is offline (Core p.295). Softs
+grant no dice pool. Knowsofts need a chipjack or knowsoft link; activesofts need a full skillwire
+system.
+
+## Not At A Stuffer Shack
+
+- **Trauma patches are not on the shelf.** Legal, but Availability **4 (48 hours)** and Street
+  Index **4** — a convenience store does not stock them. Order through the counter, a pharmacy,
+  a hospital supply desk, or your fixer. Medkits (SI 1.5) and ration bars (2/48 hrs) sit in the
+  same "must be ordered" bucket.
+- **Anything with a Legality Code** — firearms, suppressors, restricted cyberware, military
+  gear, stealth grapple line (`6P–V`), restraints (`6P–U`/`9P–U`). Permits or a black market.
+- **Cyberdecks** — cheapest stock deck is the Allegiance Sigma at **14,000¥**, Availability
+  4/7 days (Core p.304). Decks go through a decker dealer, not a food court.
+- **BTL chips** — Legality `3–Y`, plus addiction and a real chance of dying in a loop (Core
+  p.296). Street or fixer, never the counter.
+- **Matrix programs above Rating 6** — Availability climbs to 16/30 days and Street Index 3.
+  Nobody's convenience store carries a Rating 10 anything.
+- **Cyberware, vehicles, DocWagon contracts, real estate, live stock, karma.**
+
+## Food And Drink
+
+Hot case, fryer, three coffees, soyshakes, soy burritos, candy racks, cigarette machine, a beer
+cooler with the good stuff behind the counter. SR3 never printed prices for prepared fast food,
+so the branch runs on table-side judgement.
+
+> **GM PRICES:** 1-2¥ a soyshake or coffee, 2-5¥ a soy burrito or slice, 5-8¥ a hot plate,
+> 1¥ a candy bar, 1-5¥ a pack of smokes, 2-6¥ a beer over the counter. A booth meal for four
+> lands under 40¥.
+
+## If Somebody Gets Hurt
+
+Trauma patches are a **last resort**, and you want to know that before the fight, not after.
+
+- **Trauma patch:** the patient makes an **additional Body Test, Target Number 4, plus the Rating
+  of any dermal armor or blood filter** present (both restrict the medicine). Success stabilizes
+  and stops further overflow damage. It **increases the chance of lasting ill effects** — use it
+  when the alternative is dying in the aisle (Core pp.126-127, 304).
+- **First aid without a medkit** carries a **+4 target number modifier**; a medic rating higher
+  than the first responder (a DocWagon paramedic, a hospital) can re-stabilize a patient
+  (Core p.131). Awakened patients take **+2** and risk Magic loss when treated with high-powered
+  medicines (Core pp.126-127).
+- **DocWagon** basic contract is **5,000¥ per year**; higher tiers buy free resuscitations and
+  High Threat Response coverage. Resuscitation is billed within ten minutes or the immediate care
+  is free (Core p.304).
+
+## GM Notes
+
+Confidence: invented branch detail. Keep the printed rows and swap these per district.
 
 <details>
-<summary>^ Inside a typical branch — Cindy's invention, not table fact; override freely</summary>
+<summary>Branch dressing and GM calls</summary>
 
-<!-- cindy-invented:particulars -->
-
-Fluorescent light, linoleum, a wall of coolers by the counter and a hot-food case that has been
-on since the previous shift. Aisle-one chips and candy, a rack of phone cards and cheap
-recorders, a locked case behind the counter for anything a clerk has to think about. Camera in
-the corner above the register; the clerk is a night-shift hire who wants the shift to end and
-has learned not to ask about rope.
-
-The merchandise that makes this page worth reading sits at the edges: an end-cap of blank chips
-and local autonav maps, a shelf of cheap phones and pagers by the register, and — if the branch
-bothers — a locked case of climbing gear and hand tools. Medical supplies and anything with a
-Legality Code stay on order. The cameras and the credit trail are the real hazard; the shopping
-is the easy part.
+- **Staffing:** one clerk, one cook, relief driver for the morning run. The clerk is a kid, a
+  retiree, or someone with a reason not to ask questions. Nobody here carries a gun.
+- **The shelf exception:** the rule of thumb is Street Index ~1 and `Always`. If the table needs
+  one specific item and the run is going badly, a branch can plausibly have a single unit in the
+  back — that is a GM stocking call, not a printed exemption. Say what it costs in time and
+  favours.
+- **The order desk** is the interesting part of the store: cash orders with no credit trail are
+  possible but slow, and a clerk who runs orders becomes a low-grade contact worth naming.
+- **Cameras and the register:** the branch keeps footage and a credstick log. A legal buy leaves a
+  record (Core p.273). If the party needs a clean purchase, they need a fake SIN and a branch that
+  does not check, which is its own scene.
+- **Corporate skin:** Stuffer Shack is coded as an Aztechnology-chain convenience store in the
+  SR2-era *Corporate Download* (p.141), with the Hot Mama Nuke'em burrito from that same book.
+  Both are **SR2-era inspiration**, not SR3 canon; keep them as flavour unless the GM promotes
+  them.
+- **The counterfeit branch** that sold insect protein as meat is a separate entity that stole the
+  name. See [Stuffer Shack](../Organizations/Stuffer-Shack.md).
 
 </details>
 
-## See also
-- [Stuffer Shack (campaign history and counterfeit operation)](../Organizations/Stuffer-Shack.md)
-- [Locations index](README.md)
+## Sources
+
+- **SR3 Core Rulebook** — legal purchases and the corner Stuffer Shack, p.273; damage,
+  stabilization and trauma patches, pp.126-127; First Aid modifiers, p.131; registered
+  cyberterminals vs anonymous decks, p.200; cyberterminal ("tortoise") rules, pp.207-208;
+  decker secure-call rates, p.218; electronics and cellular triangulation, p.287; vision
+  enhancers, p.290; security devices, p.294; survival gear and chip rules, pp.295-296; biotech,
+  slap patches, cyberdecks and program costs, p.304.
+- **SR3 Matrix Companion** (FASA 7909) — public-access terminals as a universal service, and the
+  Search Test Table with per-hour search costs. *(Page footers unresolved in the local copy; cite
+  the table by name until pinned.)*
+- **SR2-era Corporate Download** (FASA 7125) p.141 — Aztechnology ownership and Hot Mama Nuke'em,
+  licensed as inspiration only.
